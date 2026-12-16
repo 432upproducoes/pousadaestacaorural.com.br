@@ -1,0 +1,188 @@
+/* Estação Rural — Estilos da área operacional */
+:root {
+  --ops-green: #19372b;
+  --ops-gold: #c3a36d;
+  --ops-cream: #f6f2e9;
+  --ops-paper: #fffdf8;
+  --ops-line: #dce2d9;
+  --ops-muted: #718075;
+}
+
+.ops-header {
+  background: linear-gradient(135deg, #19372b 0%, #284c3a 70%, #c3a36d 100%);
+  color: #edf2e9;
+  padding: 10px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  flex-wrap: wrap;
+}
+.ops-header .brand { font-weight: 700; letter-spacing: 0.08em; font-size: 14px; }
+.ops-header nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.ops-header nav a, .ops-header nav button {
+  color: #edf2e9;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ops-header nav a:hover, .ops-header nav button:hover { background: rgba(255,255,255,0.22); text-decoration: none; }
+.ops-user {
+  background: rgba(255,255,255,0.15);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.ops-wrap { max-width: 1140px; margin: 28px auto; padding: 0 18px 60px; }
+.ops-title { font: 600 28px 'Playfair Display', Georgia, serif; color: #19372b; margin: 0 0 4px; }
+.ops-sub { color: var(--ops-muted); margin: 0 0 22px; font-size: 14px; }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 24px; }
+.kpi-card {
+  background: var(--ops-paper);
+  border: 1px solid var(--ops-line);
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(23,52,39,0.06);
+}
+.kpi-card .val { font-size: 26px; font-weight: 700; color: #19372b; }
+.kpi-card .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ops-muted); margin-top: 2px; }
+
+.panel {
+  background: var(--ops-paper);
+  border: 1px solid var(--ops-line);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 22px rgba(23,52,39,0.05);
+}
+.panel h3 { margin: 0 0 12px; font: 600 18px 'Playfair Display', Georgia, serif; color: #19372b; }
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.b-livre { background: #d4edda; color: #155724; }
+.b-ocupado { background: #cce5ff; color: #004085; }
+.b-limpeza { background: #fff3cd; color: #856404; }
+.b-manutencao { background: #ffe0b2; color: #e65100; }
+.b-bloqueado { background: #f8d7da; color: #721c24; }
+.b-pendente { background: #fff3cd; color: #856404; }
+.b-aprovada { background: #d4edda; color: #155724; }
+.b-ativa { background: #cce5ff; color: #004085; }
+.b-recebido { background: #e2e3e5; color: #383d41; }
+.b-aceito { background: #d1ecf1; color: #0c5460; }
+.b-preparando { background: #fff3cd; color: #856404; }
+.b-pronto { background: #cce5ff; color: #004085; }
+.b-entregue { background: #d4edda; color: #155724; }
+
+table.ops {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+table.ops th, table.ops td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--ops-line);
+}
+table.ops th {
+  background: #e8ede4;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #19372b;
+}
+table.ops tr:hover td { background: #f9f7f2; }
+
+.btn-ops {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  background: #19372b;
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+}
+.btn-ops.gold { background: #b7955f; color: #fff; }
+.btn-ops.alt { background: #e9ede5; color: #19372b; border: 1px solid var(--ops-line); }
+.btn-ops.danger { background: #8d4137; }
+.btn-ops.sm { padding: 5px 10px; font-size: 11px; }
+
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  height: 380px;
+  border: 1px solid var(--ops-line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+.chat-msgs {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+  background: #f6f2e9;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.bubble {
+  max-width: 78%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.bubble.me { align-self: flex-end; background: #19372b; color: #edf2e9; border-bottom-right-radius: 3px; }
+.bubble.them { align-self: flex-start; background: #fff; border: 1px solid var(--ops-line); border-bottom-left-radius: 3px; }
+.bubble .who { font-size: 10px; opacity: 0.7; margin-bottom: 2px; }
+.chat-send {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid var(--ops-line);
+  background: #fff;
+}
+.chat-send input {
+  flex: 1;
+  border: 1px solid var(--ops-line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.toast-ops {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #19372b;
+  color: #edf2e9;
+  padding: 12px 18px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  z-index: 200;
+  font-size: 13px;
+  animation: up 0.25s ease;
+}
+@keyframes up { from { transform: translateY(16px); opacity: 0; } }
+
+@media (max-width: 700px) {
+  .ops-header { flex-direction: column; align-items: flex-start; }
+  .ops-title { font-size: 22px; }
+}
