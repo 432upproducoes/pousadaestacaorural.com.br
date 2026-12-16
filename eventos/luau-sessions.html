@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19372b">
+  <title>Luau Sessions · Estação Rural</title>
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../css/ops.css">
+  <link rel="stylesheet" href="../css/modal.css">
+  <style>
+    .ev-hero{min-height:380px;background:linear-gradient(120deg,rgba(25,55,43,.85),rgba(40,76,58,.45)),url('../assets/exterior-piscina-crepusculo.jpg') center/cover;color:#edf2e9;display:flex;align-items:flex-end;padding:50px 7% 36px}
+    .ev-hero h1{font:500 clamp(30px,4.5vw,48px)/1.12 'Playfair Display',Georgia,serif;margin:0 0 8px}
+    .ev-body{max-width:820px;margin:0 auto;padding:36px 18px 70px}
+    .ev-body h2{font:600 22px 'Playfair Display',Georgia,serif;color:#19372b;margin:26px 0 10px}
+    .ev-body p{color:#536457;line-height:1.7;font-size:15px}
+    .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  </style>
+<link rel="stylesheet" href="../css/header.css"></head>
+<body>
+<div id="erSharedHeader"></div>
+  <header class="ops-header">
+    <div class="brand"><a href="../index.html" style="color:inherit">ESTAÇÃO RURAL</a></div>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../eventos.html">Eventos</a>
+      <a href="../login.html">Acesso</a>
+    </nav>
+  </header>
+  <div class="ev-hero">
+    <div>
+      <p style="letter-spacing:.15em;font-size:11px;text-transform:uppercase;opacity:.85;margin:0 0 6px">Quando a natureza silencia e a música acontece</p>
+      <h1>Luau Sessions</h1>
+      <p style="max-width:480px;opacity:.9;font-size:14px;margin:0">Noites de música ao vivo sob as estrelas, com gastronomia e ambiente acolhedor.</p>
+    </div>
+  </div>
+  <div class="ev-body" id="interesse">
+    <h2>A experiência</h2>
+    <p>O Luau Sessions é o encontro da música intimista com a noite da Estação Rural. Apresentações cuidadosamente escolhidas, mesa da casa e a paisagem como cenário.</p>
+    <p>Programação sob consulta — datas especiais ao longo da temporada.</p>
+    <h2>Como participar</h2>
+    <p>Hóspedes têm prioridade. Não hóspedes podem registrar interesse; a equipe confirma conforme capacidade.</p>
+    <div class="cta-row">
+      <button class="btn-ops" onclick="interesse()">Demonstrar interesse</button>
+      <button class="btn-ops gold" onclick="inscrever()">Inscrever-se</button>
+      <a class="btn-ops alt" href="../eventos.html">Todos os eventos</a>
+    </div>
+  </div>
+  <script src="../js/core/store.js"></script>
+  <script src="../js/core/seed.js"></script>
+  <script src="../js/core/modal.js"></script>
+  <script>
+    const d = window.ER.store.read();
+    const ev = d.events.find(e => e.slug === 'luau-sessions') || d.events[0];
+    const eventId = ev ? ev.id : 'ev_01';
+    window.interesse = async () => {
+      const form = await window.ER.modal.open({ title: 'Demonstrar interesse', fields: [
+        { name: 'name', label: 'Nome completo', required: true },
+        { name: 'contact', label: 'WhatsApp ou e-mail', required: true }
+      ], confirmLabel: 'Registrar interesse' });
+      if (!form) return;
+      const data = window.ER.store.read();
+      data.eventRegistrations.push({ id: window.ER.store.uid('ereg'), eventId, name: form.name.trim(), contact: form.contact.trim(), type: 'interesse', at: window.ER.store.now(), status: 'registrado' });
+      window.ER.store.write(data);
+      await window.ER.modal.alert('Seu interesse foi registrado. A equipe entrará em contato para confirmar os detalhes.');
+    };
+    window.inscrever = async () => {
+      const form = await window.ER.modal.open({ title: 'Inscrição na experiência', fields: [
+        { name: 'name', label: 'Nome completo', required: true },
+        { name: 'contact', label: 'WhatsApp ou e-mail', required: true },
+        { name: 'participants', label: 'Número de participantes', type: 'number', value: 1, required: true }
+      ], confirmLabel: 'Enviar inscrição' });
+      if (!form) return;
+      const participants = Number(form.participants);
+      if (!Number.isInteger(participants) || participants < 1 || participants > 30) { await window.ER.modal.alert('Informe de 1 a 30 participantes.'); return; }
+      const data = window.ER.store.read();
+      const event = data.events.find(x => x.id === eventId);
+      if (!event) { await window.ER.modal.alert('Evento não encontrado.'); return; }
+      const count = data.eventRegistrations.filter(r => r.eventId === eventId && r.type === 'inscricao' && !['lista_espera','cancelado'].includes(r.status)).reduce((sum,r) => sum + Number(r.participants || 1), 0);
+      const status = event.capacity && count + participants > event.capacity ? 'lista_espera' : 'aguardando_confirmacao';
+      data.eventRegistrations.push({ id: window.ER.store.uid('ereg'), eventId, name: form.name.trim(), contact: form.contact.trim(), participants, type: 'inscricao', at: window.ER.store.now(), status });
+      window.ER.store.write(data);
+      await window.ER.modal.alert(status === 'lista_espera' ? 'A capacidade foi atingida. Sua inscrição foi registrada na lista de espera.' : 'Inscrição recebida. A participação depende de confirmação manual da equipe.');
+    };
+  </script>
+<script src="../js/core/auth.js"></script><script src="../js/header.js" defer></script></body>
+</html>

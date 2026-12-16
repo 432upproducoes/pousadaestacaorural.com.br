@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19372b">
+  <title>Crepúsculo Sessions · Estação Rural</title>
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../css/ops.css">
+  <link rel="stylesheet" href="../css/modal.css">
+  <style>
+    .ev-hero{min-height:380px;background:linear-gradient(120deg,rgba(25,55,43,.85),rgba(40,76,58,.5)),url('../assets/interior-patio-panorama-crepusculo.jpg') center/cover;color:#edf2e9;display:flex;align-items:flex-end;padding:50px 7% 36px}
+    .ev-hero h1{font:500 clamp(30px,4.5vw,48px)/1.12 'Playfair Display',Georgia,serif;margin:0 0 8px}
+    .ev-body{max-width:900px;margin:0 auto;padding:36px 18px 70px}
+    .ev-body h2{font:600 22px 'Playfair Display',Georgia,serif;color:#19372b;margin:26px 0 10px}
+    .ev-body p{color:#536457;line-height:1.7;font-size:15px}
+    /* Carousel */
+    .carousel{position:relative;overflow:hidden;border-radius:16px;background:#19372b;aspect-ratio:16/9;max-height:420px;user-select:none;touch-action:pan-y}
+    .carousel-track{display:flex;height:100%;transition:transform .55s cubic-bezier(.4,0,.2,1);will-change:transform}
+    .carousel-slide{min-width:100%;height:100%;position:relative}
+    .carousel-slide img{width:100%;height:100%;object-fit:cover;display:block}
+    .carousel-slide .cap{position:absolute;left:0;right:0;bottom:0;padding:18px 22px;background:linear-gradient(transparent,rgba(16,40,31,.88));color:#edf2e9;font:600 15px 'Playfair Display',Georgia,serif}
+    .carousel-btn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:20px;cursor:pointer;z-index:2;backdrop-filter:blur(4px)}
+    .carousel-btn:hover{background:rgba(255,255,255,.3)}
+    .carousel-btn.prev{left:12px}.carousel-btn.next{right:12px}
+    .carousel-dots{display:flex;justify-content:center;gap:8px;margin-top:12px}
+    .carousel-dots button{width:8px;height:8px;border-radius:50%;border:0;background:#c3a36d;opacity:.35;cursor:pointer}
+    .carousel-dots button.on{opacity:1}
+    .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  </style>
+<link rel="stylesheet" href="../css/header.css"></head>
+<body>
+<div id="erSharedHeader"></div>
+  <header class="ops-header">
+    <div class="brand"><a href="../index.html" style="color:inherit">ESTAÇÃO RURAL</a></div>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../eventos.html">Eventos</a>
+      <a href="../login.html">Acesso</a>
+    </nav>
+  </header>
+
+  <div class="ev-hero">
+    <div>
+      <p style="letter-spacing:.15em;font-size:11px;text-transform:uppercase;opacity:.85;margin:0 0 6px">Quando a natureza silencia e a música acontece</p>
+      <h1>Crepúsculo Sessions</h1>
+      <p style="max-width:480px;opacity:.9;font-size:14px;margin:0">Sessões de amanhecer, entardecer, luau e tardezinha — música e paisagem no mesmo tempo.</p>
+    </div>
+  </div>
+
+  <div class="ev-body">
+    <h2>Momentos</h2>
+    <div class="carousel" id="carousel">
+      <div class="carousel-track" id="track">
+        <div class="carousel-slide"><img src="../assets/exterior-piscina-crepusculo.jpg" alt="Crepúsculo"><div class="cap">Sessões de entardecer</div></div>
+        <div class="carousel-slide"><img src="../assets/interior-patio-panorama-crepusculo.jpg" alt="Pátio"><div class="cap">Crepúsculo no pátio</div></div>
+        <div class="carousel-slide"><img src="../assets/restaurante-crepusculo.jpg" alt="Restaurante"><div class="cap">Mesa e música</div></div>
+        <div class="carousel-slide"><img src="../assets/exterior-sede-crepusculo.jpg" alt="Sede"><div class="cap">Luau e tardezinha</div></div>
+        <div class="carousel-slide"><img src="../assets/interior-detalhe-crepusculo.jpg" alt="Detalhe"><div class="cap">Sessões de amanhecer</div></div>
+      </div>
+      <button class="carousel-btn prev" id="prev" aria-label="Anterior">‹</button>
+      <button class="carousel-btn next" id="next" aria-label="Próximo">›</button>
+    </div>
+    <div class="carousel-dots" id="dots"></div>
+
+    <h2>Sobre</h2>
+    <p>O Crepúsculo Sessions reúne apresentações intimistas pensadas para o ritmo da Estação Rural: voz, violão e repertório escolhido para acompanhar a mudança de luz. Amanhecer, entardecer, luau e tardezinha — cada sessão com sua atmosfera.</p>
+    <p>A frase aprovada permanece: <strong>Quando a natureza silencia e a música acontece.</strong></p>
+
+    <div class="cta-row">
+      <button class="btn-ops" onclick="interesse()">Demonstrar interesse</button>
+      <button class="btn-ops gold" onclick="inscrever()">Inscrever-se</button>
+      <a class="btn-ops alt" href="../eventos.html">Todos os eventos</a>
+    </div>
+  </div>
+
+  <script src="../js/core/store.js"></script>
+  <script src="../js/core/seed.js"></script>
+  <script src="../js/core/modal.js"></script>
+  <script>
+    // Carousel: auto ~15s, drag, touch, pause on interact
+    (function(){
+      const track = document.getElementById('track');
+      const slides = [...track.children];
+      const dots = document.getElementById('dots');
+      let i = 0, timer = null, interacting = false, startX = 0, deltaX = 0, dragging = false;
+
+      slides.forEach((_, idx) => {
+        const b = document.createElement('button');
+        b.setAttribute('aria-label', 'Slide ' + (idx+1));
+        b.onclick = () => go(idx, true);
+        dots.appendChild(b);
+      });
+
+      function go(n, user) {
+        if (user) pause();
+        i = (n + slides.length) % slides.length;
+        track.style.transform = 'translateX(' + (-i * 100) + '%)';
+        [...dots.children].forEach((d, idx) => d.classList.toggle('on', idx === i));
+      }
+      function next(){ go(i+1); }
+      function prev(){ go(i-1, true); }
+      function pause(){ interacting = true; clearInterval(timer); setTimeout(() => { interacting = false; startAuto(); }, 8000); }
+      function startAuto(){ clearInterval(timer); timer = setInterval(() => { if (!interacting) next(); }, 15000); }
+
+      document.getElementById('next').onclick = () => { next(); pause(); };
+      document.getElementById('prev').onclick = prev;
+
+      // Pointer drag
+      track.addEventListener('pointerdown', e => { dragging = true; startX = e.clientX; deltaX = 0; track.setPointerCapture(e.pointerId); pause(); });
+      track.addEventListener('pointermove', e => { if (!dragging) return; deltaX = e.clientX - startX; track.style.transition = 'none'; track.style.transform = 'translateX(calc(' + (-i*100) + '% + ' + deltaX + 'px))'; });
+      track.addEventListener('pointerup', () => {
+        dragging = false; track.style.transition = '';
+        if (Math.abs(deltaX) > 50) { deltaX < 0 ? next() : prev(); }
+        else go(i);
+        deltaX = 0;
+      });
+
+      go(0); startAuto();
+    })();
+
+    const d = window.ER.store.read();
+    const ev = d.events.find(e => e.slug === 'crepusculo-sessions') || d.events[1];
+    const eventId = ev ? ev.id : 'ev_02';
+    window.interesse = async () => {
+      const form = await window.ER.modal.open({ title: 'Demonstrar interesse', fields: [
+        { name: 'name', label: 'Nome completo', required: true },
+        { name: 'contact', label: 'WhatsApp ou e-mail', required: true }
+      ], confirmLabel: 'Registrar interesse' });
+      if (!form) return;
+      const data = window.ER.store.read();
+      data.eventRegistrations.push({ id: window.ER.store.uid('ereg'), eventId, name: form.name.trim(), contact: form.contact.trim(), type: 'interesse', at: window.ER.store.now(), status: 'registrado' });
+      window.ER.store.write(data);
+      await window.ER.modal.alert('Seu interesse foi registrado. A equipe entrará em contato para confirmar os detalhes.');
+    };
+    window.inscrever = async () => {
+      const form = await window.ER.modal.open({ title: 'Inscrição na experiência', fields: [
+        { name: 'name', label: 'Nome completo', required: true },
+        { name: 'contact', label: 'WhatsApp ou e-mail', required: true },
+        { name: 'participants', label: 'Número de participantes', type: 'number', value: 1, required: true }
+      ], confirmLabel: 'Enviar inscrição' });
+      if (!form) return;
+      const participants = Number(form.participants);
+      if (!Number.isInteger(participants) || participants < 1 || participants > 30) { await window.ER.modal.alert('Informe de 1 a 30 participantes.'); return; }
+      const data = window.ER.store.read();
+      const event = data.events.find(x => x.id === eventId);
+      if (!event) { await window.ER.modal.alert('Evento não encontrado.'); return; }
+      const count = data.eventRegistrations.filter(r => r.eventId === eventId && r.type === 'inscricao' && !['lista_espera','cancelado'].includes(r.status)).reduce((sum,r) => sum + Number(r.participants || 1), 0);
+      const status = event.capacity && count + participants > event.capacity ? 'lista_espera' : 'aguardando_confirmacao';
+      data.eventRegistrations.push({ id: window.ER.store.uid('ereg'), eventId, name: form.name.trim(), contact: form.contact.trim(), participants, type: 'inscricao', at: window.ER.store.now(), status });
+      window.ER.store.write(data);
+      await window.ER.modal.alert(status === 'lista_espera' ? 'A capacidade foi atingida. Sua inscrição foi registrada na lista de espera.' : 'Inscrição recebida. A participação depende de confirmação manual da equipe.');
+    };
+  </script>
+<script src="../js/core/auth.js"></script><script src="../js/header.js" defer></script></body>
+</html>
