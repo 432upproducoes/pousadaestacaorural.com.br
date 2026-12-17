@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#19372b">
+<title>Estação Rural | Natureza, hospitalidade e experiências</title>
+<meta name="description" content="Estação Rural — hospedagem, camping, motorhomes e experiências em contato com a natureza. Faça seu orçamento pelo WhatsApp.">
+<meta property="og:title" content="Estação Rural | Natureza, hospitalidade e experiências"><meta property="og:description" content="Um lugar para desacelerar. Quartos, camping, motorhomes e experiências ao ar livre."><meta property="og:image" content="assets/exterior-piscina-dia.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="assets/logo-estacao-rural.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#19372b;--sage:#e8ede4;--cream:#f6f2e9;--paper:#fffdf8;--gold:#c3a36d;--ink:#24352b;--muted:#657468;--line:#dce2d9;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--shadow:0 18px 55px #1734271c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-text-size-adjust:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}img{display:block}
+.header{height:76px;position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 5%;background:#f6f2e9f2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--forest)}.brand img{width:40px;height:52px;object-fit:contain}.brand b{display:block;font-size:12px;letter-spacing:.18em}.brand small{display:block;font-size:8px;letter-spacing:.16em;color:#7c897e}
+.nav{display:flex;align-items:center;gap:22px;font-size:12px;font-weight:600;color:#536457}.nav a:hover{color:#a38450}.nav .navcta{background:var(--forest);color:#fff;padding:12px 16px}.menu{display:none;border:0;background:none;font-size:26px;color:var(--forest);padding:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;padding:15px 22px;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.primary{background:var(--forest);color:#fff}.btn.gold{background:#d2b47d;color:#1b3327}.btn.outline{border-color:#e8e5d8;color:#fff}.btn svg{width:17px;height:17px;fill:currentColor}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#9a7f4f;margin:0 0 14px}.eyebrow.light{color:#e4d1a9}
+.hero{height:min(760px,80vh);min-height:600px;position:relative;display:flex;align-items:center;color:#fff}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#10281fc4,#10281f30 72%),linear-gradient(0deg,#10281f55,transparent 45%)}
+.hero-copy{position:relative;z-index:1;margin-left:10%;max-width:650px;padding-bottom:30px}.hero h1{font:500 clamp(48px,6.5vw,86px)/1.02 var(--serif);letter-spacing:-.035em;margin:0 0 22px}.hero h1 em{color:#e3cfaa}.hero-copy>p:not(.eyebrow){max-width:480px;font-size:15px;color:#eef1e9;line-height:1.8}.hero-actions{display:flex;align-items:center;gap:22px;margin-top:28px;flex-wrap:wrap}.hero-actions a:not(.btn){font-size:12px;border-bottom:1px solid #e4e8df;padding-bottom:5px}.hero-caption{position:absolute;z-index:2;left:6%;right:6%;bottom:22px;display:flex;justify-content:space-between;color:#e8eee6;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+.section{padding:84px 9%}.section.alt{background:var(--sage)}.title{font:500 clamp(35px,4.2vw,55px)/1.13 var(--serif);letter-spacing:-.03em;margin:0}.title em{color:#83957e}
+.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:8%;align-items:end;padding:90px 9% 65px}.intro p:not(.eyebrow),.head>p{color:var(--muted);font-size:14px;line-height:1.9;margin:0 0 18px}
+.photo-grid{padding:0 9% 85px;display:grid;grid-template-columns:1.25fr .75fr;gap:15px}.photo-grid img{width:100%;object-fit:cover}.photo-grid .large{height:400px}.photo-side{display:grid;grid-template-rows:1fr auto;gap:12px}.photo-side img{height:280px}.photo-caption{font:21px var(--serif)}.photo-caption small{display:block;color:#9b8055;font:700 9px var(--sans);letter-spacing:.16em;margin-bottom:6px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:8%;margin-bottom:36px}.head>p{max-width:390px;margin:0}
+.stays{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stay{background:#fff;border:1px solid var(--line);overflow:hidden;cursor:pointer;transition:.2s;text-align:left;padding:0;color:inherit}.stay:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.stay img{width:100%;height:205px;object-fit:cover}.stay-body{padding:18px}.tag{font-size:9px;font-weight:700;letter-spacing:.17em;color:#9a8055}.stay h3{font:24px var(--serif);font-weight:500;margin:7px 0}.stay p{font-size:12px;color:var(--muted);margin:0 0 12px;min-height:56px}.more{display:block;border-top:1px solid #e7eae4;padding-top:12px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.booking{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);padding:26px;border-radius:3px}.booking h3{font:24px var(--serif);font-weight:500;margin:0 0 18px}.fields{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.field{min-width:0}.field label{display:block;font-size:9px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#758176;margin-bottom:7px}.field input,.field select{display:block;width:100%;min-width:0;height:52px;background:#fff;border:1px solid var(--line);padding:0 12px;color:var(--ink);border-radius:3px;-webkit-appearance:none;appearance:none;font-size:16px}.field select{background-image:linear-gradient(45deg,transparent 50%,#718075 50%),linear-gradient(135deg,#718075 50%,transparent 50%);background-position:calc(100% - 18px) 23px,calc(100% - 13px) 23px;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.booking .btn{width:100%;margin-top:16px;padding:17px}.note{font-size:11px;color:#7b877d;line-height:1.7;margin:10px 0 0}.err{color:#a3402f;font-size:12px;margin:10px 0 0;display:none}
+.pcs{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pc{position:relative;perspective:1200px;cursor:pointer;transition:transform .25s;-webkit-tap-highlight-color:transparent}.pc:nth-child(odd){transform:rotate(-.5deg)}.pc:nth-child(even){transform:rotate(.5deg)}.pc:hover{transform:rotate(0) translateY(-4px)}
+.pc-in{position:relative;display:grid;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transition:transform .7s cubic-bezier(.4,.2,.2,1)}.pc.flipped .pc-in{transform:rotateY(180deg)}
+.pc-f,.pc-b{grid-area:1/1;position:relative;-webkit-backface-visibility:hidden;backface-visibility:hidden;text-align:left;color:var(--ink);background:#fbf6ea;border:9px solid transparent;border-image:repeating-linear-gradient(135deg,#2f7a50 0 14px,#fbf6ea 14px 26px,#e3b73c 26px 40px,#fbf6ea 40px 52px) 9;box-shadow:0 10px 28px #17342722;transition:box-shadow .25s}.pc:hover .pc-f,.pc:hover .pc-b{box-shadow:0 18px 40px #17342733}
+.pc-f{display:grid;grid-template-columns:44% 1fr;gap:18px;align-items:center;padding:16px}.pc-f:focus-visible{outline:2px solid #2f7a50;outline-offset:3px}
+.pc-b{transform:rotateY(180deg);padding:22px 20px;display:flex;flex-direction:column;justify-content:center;cursor:default}.pc-b .acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}.pc-b .btn{padding:12px 14px}.pc-b .back{background:none;border:0;padding:6px 2px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#2f7a50}
+.pc img{width:100%;aspect-ratio:4/3;object-fit:cover;border:5px solid #fff;box-shadow:0 3px 10px #0003;transform:rotate(-2deg)}.pc small{display:block;font-size:8px;letter-spacing:.2em;color:#9a8055;font-weight:700;margin-bottom:6px;padding-right:58px}.pc-b small{padding-right:0}.pc h3{font:italic 500 23px/1.15 var(--serif);color:var(--forest);margin:0 0 8px}.pc p{font-size:12px;line-height:1.65;color:var(--muted);margin:0 0 10px}.pc .flip{font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#2f7a50}
+.stamp{position:absolute;top:8px;right:8px;width:44px;height:52px;border:2px dashed #2f7a50;display:grid;place-items:center;font-size:20px;color:#2f7a50;background:#fff8}.pm{position:absolute;top:12px;right:44px;width:52px;height:52px;border:1.5px solid #2f7a5088;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:6px;letter-spacing:.08em;line-height:1.3;color:#2f7a50;transform:rotate(-12deg);opacity:.75;font-weight:700}
+.session{display:grid;grid-template-columns:1fr 1fr;background:var(--forest);color:#fff;touch-action:pan-y}.session>img{width:100%;height:100%;min-height:460px;object-fit:cover}.session-copy{padding:68px 12%;align-self:center}.session-copy h2{font:500 clamp(43px,5vw,65px)/1.02 var(--serif);margin:0 0 18px}.session-copy h2 em{color:#ddc79d}.session-copy p:not(.eyebrow){font-size:14px;line-height:1.85;color:#e0e8df;margin:0 0 22px}.dots{display:flex;gap:10px;margin-top:24px;align-items:center}.dots button{width:10px;height:10px;border:1px solid #d8c69f;border-radius:50%;background:transparent;padding:0}.dots button[aria-current=true]{background:#d8c69f}.dots .arr{width:auto;height:auto;border:1px solid #ffffff70;border-radius:0;color:#fff;padding:7px 13px;margin-left:8px}.dots .arr+.arr{margin-left:0}
+.event{display:grid;grid-template-columns:150px 1fr 140px;gap:18px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--line);transition:background .2s}.event:first-child{border-top:1px solid var(--line)}.event:hover{background:#f0f3ed}.event .d{font-size:10px;color:#a28658;font-weight:700;letter-spacing:.12em}.event h3{font:21px var(--serif);font-weight:500;margin:0}.event p{font-size:12px;color:var(--muted);margin:3px 0 0}.event .t{text-align:right;font-size:9px;letter-spacing:.13em;color:#7e8c80;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery figure{margin:0;background:#fff;overflow:hidden;cursor:zoom-in}.gallery img{width:100%;height:230px;object-fit:cover;transition:transform .5s}.gallery figure:hover img{transform:scale(1.03)}.gallery figcaption{padding:12px 14px;font:17px var(--serif);color:var(--forest)}
+.music{display:grid;grid-template-columns:1fr 1fr;background:#172f25;color:#fff}.music-copy{padding:58px 11%;align-self:center}.music h2{font:500 clamp(38px,4.5vw,60px)/1.05 var(--serif);margin:0 0 15px}.music h2 em{color:#ddc79d}.music p{font-size:14px;line-height:1.85;color:#e0e8df}.music>img{width:100%;height:100%;min-height:370px;object-fit:cover}
+.cta{text-align:center;background:var(--paper);padding:85px 7%}.cta h2{font:500 clamp(40px,5vw,64px)/1.1 var(--serif);margin:0 0 26px;color:var(--forest)}.cta h2 em{color:#9a7f4f}.cta .btn.primary{background:#1f8a52}
+.footer{background:#142d22;color:#e9eee6;padding:44px 7% 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer .brand{color:#fff}.footer .brand small{color:#bac6b8}.footer p{font:17px var(--serif);color:#c8d2c5;margin:0}.footer .fw{font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px}.footer .fw svg{width:18px;height:18px;fill:#4ade80}.footer small{width:100%;border-top:1px solid #3c5144;padding-top:15px;color:#aab7aa;font-size:10px}
+.wa{position:fixed;z-index:40;right:18px;bottom:18px;display:flex;align-items:center;gap:10px;height:64px;min-width:64px;padding:0 22px 0 16px;border-radius:40px;background:#25d366;color:#fff;font-size:13px;font-weight:700;box-shadow:0 8px 26px #0b21195c;animation:pulse 2.6s infinite}.wa svg{width:34px;height:34px;fill:#fff;flex:none}@keyframes pulse{0%{box-shadow:0 8px 26px #0b21195c,0 0 0 0 #25d36699}70%{box-shadow:0 8px 26px #0b21195c,0 0 0 16px #25d36600}100%{box-shadow:0 8px 26px #0b21195c,0 0 0 0 #25d36600}}
+.ov{display:none;position:fixed;inset:0;z-index:100;background:#0d2119d9;align-items:center;justify-content:center;padding:18px;overflow-y:auto}.ov.open{display:flex}.dlg{position:relative;width:min(900px,100%);max-height:92vh;max-height:92dvh;overflow:auto;background:var(--paper);box-shadow:0 25px 90px #0005;display:grid;grid-template-columns:1fr 1fr}.dlg>img{width:100%;height:100%;min-height:350px;max-height:620px;object-fit:cover}.dlg-copy{padding:clamp(22px,4vw,42px);align-self:center}.dlg-copy h2{font:500 clamp(30px,4vw,42px)/1.1 var(--serif);color:var(--forest);margin:0 0 15px}.dlg-copy p{font-size:14px;line-height:1.85;color:var(--muted)}.dlg-copy .btn{margin:12px 8px 0 0}.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:16px 0}.mini button{border:0;padding:0;background:none}.mini img{width:100%;height:72px;object-fit:cover}.x{position:absolute;top:10px;right:10px;z-index:3;width:40px;height:40px;border:0;border-radius:50%;background:#fff;color:var(--forest);font-size:26px;box-shadow:0 3px 15px #0002}
+.lb{display:none;position:fixed;inset:0;z-index:120;background:#07130ef2;align-items:center;justify-content:center;padding:55px 70px;flex-direction:column}.lb.open{display:flex}.lb img{max-width:100%;max-height:78vh;object-fit:contain}.lb p{color:#fff;font-size:13px;margin:14px 0 0}.lb button{position:absolute;border:1px solid #ffffff55;background:#ffffff18;color:#fff;font-size:28px;width:46px;height:54px}.lb .p{left:12px;top:50%}.lb .n{right:12px;top:50%}.lb .c{right:14px;top:12px;border:0;background:none;font-size:36px}
+@media(max-width:900px){.fields{grid-template-columns:1fr 1fr}.stays{grid-template-columns:1fr 1fr}.head{display:block}.head>p{margin-top:14px}.pcs{grid-template-columns:1fr}.nav{gap:14px}}
+@media(max-width:760px){.header{height:68px}.menu{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:14px 7% 20px;flex-direction:column;align-items:stretch;gap:0;box-shadow:var(--shadow)}.nav.open{display:flex}.nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}.nav .navcta{text-align:center;margin-top:12px;border:0}
+.hero{height:640px;min-height:0}.hero-copy{margin:0 7%}.hero-caption{font-size:7px}.intro{grid-template-columns:1fr;padding:65px 7% 45px;gap:18px}.photo-grid{padding:0 7% 65px;grid-template-columns:1fr}.photo-grid .large{height:270px}.photo-side{grid-template-columns:1fr 1fr;grid-template-rows:1fr}.photo-side img{height:170px}.photo-caption{font-size:16px}.section{padding:62px 7%}.booking{padding:18px}.stays{grid-template-columns:1fr}.stay img{height:220px}.session,.music{grid-template-columns:1fr}.session>img{height:260px;min-height:260px}.session-copy{padding:50px 7%}.music>img{min-height:240px;max-height:260px;order:-1}.music-copy{padding:48px 7%}.event{grid-template-columns:1fr;gap:4px}.event .t{text-align:left}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:170px}.footer{display:block}.footer p,.footer .fw{margin:18px 0}.dlg{grid-template-columns:1fr}.dlg>img{min-height:210px;max-height:260px}.mini img{height:60px}.lb{padding:55px 10px 75px}.lb button{width:38px;height:46px}.wa{height:60px;padding:0 18px 0 12px;font-size:12px}.wa svg{width:32px;height:32px}.pc-f{grid-template-columns:40% 1fr;gap:12px;padding:12px}.pc-b{padding:16px 14px}.pc h3{font-size:20px}.pc p{font-size:11px}}
+@media(max-width:380px){.pc-f{grid-template-columns:1fr}.pc small{padding-right:0}.pm{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></symbol></svg>
+
+<header class="header"><a class="brand" href="#inicio"><img src="assets/logo-estacao-rural.png" alt="Estação Rural"><span><b>ESTAÇÃO RURAL</b><small>NATUREZA & HOSPITALIDADE</small></span></a>
+<button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav class="nav" id="nav"><a href="#acomodacoes">Hospedagem</a><a href="#experiencias">Experiências</a><a href="#agenda">Agenda</a><a href="#galeria">Galeria</a><a class="navcta" href="#reservar">Reservar a data</a></nav></header>
+
+<main>
+<section class="hero" id="inicio"><img src="assets/exterior-piscina-dia.jpg" alt="Vista da piscina, deck e sede da Estação Rural em dia ensolarado" fetchpriority="high">
+<div class="hero-copy"><p class="eyebrow light">BEM-VINDO À ESTAÇÃO</p><h1>Um lugar para<br><em>desacelerar.</em></h1><p>Hospedagem, gastronomia e experiências em contato com a natureza. Um refúgio para descansar, explorar e criar boas histórias.</p><div class="hero-actions"><a class="btn gold" href="#reservar">Fazer orçamento / pré-reserva</a><a href="#experiencias">Descobrir experiências ↓</a></div></div>
+<div class="hero-caption"><span>Estação Rural · Natureza & hospitalidade</span><span>Um destino para viver momentos</span></div></section>
+
+<section class="intro" id="pousada"><div><p class="eyebrow">MAIS DO QUE UMA HOSPEDAGEM</p><h2 class="title">Um refúgio para se reconectar.<br><em>Uma estação de experiências.</em></h2></div><div><p>A Estação Rural reúne o acolhimento de uma pousada, a liberdade do camping, a praticidade para motorhomes e experiências em meio à natureza. Um destino para diferentes formas de viajar e aproveitar.</p><a class="btn primary" href="#acomodacoes">Conhecer a hospedagem</a></div></section>
+
+<section class="photo-grid"><div class="large"><img src="assets/interior-corredor-dia.jpg" alt="Corredor e área de convivência da Estação Rural" loading="lazy" style="height:100%"></div><div class="photo-side"><img src="assets/interior-patio-dia.jpg" alt="Pátio e área de convivência iluminados pelo sol" loading="lazy"><div class="photo-caption"><small>ARQUITETURA, NATUREZA E ACOLHIMENTO</small>Espaços para aproveitar cada momento.</div></div></section>
+
+<section class="section alt" id="acomodacoes"><div class="head"><div><p class="eyebrow">ESCOLHA COMO QUER VIVER A ESTAÇÃO</p><h2 class="title">Sua estadia,<br><em>do seu jeito.</em></h2></div><p>Quartos, suítes, camping e motorhomes. Toque em cada opção para conhecer e consulte a disponibilidade para as suas datas.</p></div>
+<div class="stays" id="stays"></div></section>
+
+<section class="section" id="reservar"><div class="head"><div><p class="eyebrow">RESERVA DIRETA</p><h2 class="title">Sua próxima estadia<br><em>começa aqui.</em></h2></div><p>Escolha a modalidade, informe as datas e envie sua solicitação. Nossa equipe responde pelo WhatsApp.</p></div>
+<div class="booking"><h3>Consultar orçamento e disponibilidade</h3>
+<div class="fields"><div class="field"><label for="ci">Check-in</label><input type="date" id="ci"></div><div class="field"><label for="co">Check-out</label><input type="date" id="co"></div><div class="field"><label for="gu">Hóspedes</label><select id="gu"><option>1 hóspede</option><option selected>2 hóspedes</option><option>3 hóspedes</option><option>4 hóspedes</option><option>5 hóspedes</option><option>6 ou mais hóspedes</option></select></div><div class="field"><label for="kd">Acomodação</label><select id="kd"><option>Quarto / suíte</option><option>Cabana</option><option>Camping</option><option>Motorhome</option></select></div></div>
+<p class="err" id="err" role="alert">O check-out precisa ser depois do check-in.</p>
+<button class="btn primary" id="send" style="background:#1f8a52"><svg><use href="#wa"/></svg>Solicitar pelo WhatsApp</button><p class="note">Nossa equipe confirmará a disponibilidade e as condições da estadia.</p></div></section>
+
+<section class="section alt" id="experiencias"><div class="head"><div><p class="eyebrow">VIVA A ESTAÇÃO</p><h2 class="title">Experiências que<br><em>ficam na memória.</em></h2></div><p>Mais motivos para chegar, permanecer e voltar. Toque no cartão para virar e ver mais. Atividades sujeitas à programação e confirmação.</p></div>
+<div class="pcs" id="pcs"></div></section>
+
+<section class="session" id="sessions" aria-label="Experiências musicais em destaque"><img id="sImg" src="assets/exterior-piscina-crepusculo.jpg" alt="Crepúsculo Sessions na Estação Rural">
+<div class="session-copy"><p class="eyebrow light">EXPERIÊNCIAS MUSICAIS</p><h2 id="sTitle">Crepúsculo<br><em>Sessions.</em></h2><p id="sText"></p><a class="btn outline" id="sLink" href="eventos/crepusculo-sessions.html">Conhecer a experiência</a>
+<div class="dots"><button data-d="0" aria-label="Crepúsculo Sessions" aria-current="true"></button><button data-d="1" aria-label="Luau Sessions" aria-current="false"></button><button data-d="2" aria-label="Tardezinha Sessions" aria-current="false"></button><button class="arr" id="sPrev" aria-label="Anterior">←</button><button class="arr" id="sNext" aria-label="Próxima">→</button></div></div></section>
+
+<section class="section" id="agenda"><div class="head"><div><p class="eyebrow">O ANO ACONTECE AQUI</p><h2 class="title">Agenda de<br><em>experiências.</em></h2></div><p>Temporadas e encontros que podem transformar uma simples viagem em uma ocasião especial.</p></div>
+<div>
+<a class="event" href="eventos/verao.html"><span class="d">JANEIRO</span><span><h3>Verão na Estação</h3><p>Férias, piscina e dias para aproveitar com a família.</p></span><span class="t">FÉRIAS</span></a>
+<a class="event" href="eventos/escapada-carnaval.html"><span class="d">FEVEREIRO</span><span><h3>Escapada de Carnaval</h3><p>Natureza, tranquilidade e descanso.</p></span><span class="t">NATUREZA</span></a>
+<a class="event" href="eventos/arraia.html"><span class="d">JUNHO</span><span><h3>Arraiá da Estação</h3><p>Sabores típicos, música e encontro.</p></span><span class="t">FESTA JUNINA</span></a>
+<a class="event" href="eventos/ferias.html"><span class="d">JULHO</span><span><h3>Férias no Campo</h3><p>Atividades ao ar livre e experiências para famílias.</p></span><span class="t">FÉRIAS</span></a>
+<a class="event" href="eventos/luau-sessions.html"><span class="d">DATAS SELECIONADAS</span><span><h3>Luau & Crepúsculo Sessions</h3><p>Música, paisagem e encontros especiais.</p></span><span class="t">MÚSICA</span></a>
+<a class="event" href="eventos/virada-estacao-rural.html"><span class="d">DEZEMBRO</span><span><h3>Virada Estação Rural</h3><p>Uma celebração de fim de ano e o primeiro nascer do sol do novo ano.</p></span><span class="t">RÉVEILLON</span></a>
+</div><p class="note">Consulte a agenda atualizada e as condições de cada experiência.</p></section>
+
+<section class="section alt" id="galeria"><div class="head"><div><p class="eyebrow">UM OLHAR SOBRE A ESTAÇÃO</p><h2 class="title">Luz, natureza<br><em>e acolhimento.</em></h2></div><p>Uma pequena seleção de ambientes e momentos da propriedade.</p></div>
+<div class="gallery" id="gal">
+<figure><img src="assets/exterior-piscina-dia.jpg" alt="Piscina e paisagismo em luz natural" loading="lazy"><figcaption>Piscina & paisagem</figcaption></figure>
+<figure><img src="assets/exterior-varanda-dia.jpg" alt="Varanda externa da propriedade" loading="lazy"><figcaption>Varanda rural</figcaption></figure>
+<figure><img src="assets/interior-corredor-dia.jpg" alt="Corredor interno e área de convivência" loading="lazy"><figcaption>Arquitetura & acolhimento</figcaption></figure>
+<figure><img src="assets/restaurante-dia.jpg" alt="Restaurante e área de refeições" loading="lazy"><figcaption>Restaurante</figcaption></figure>
+<figure><img src="assets/exterior-piscina-crepusculo.jpg" alt="Piscina ao crepúsculo" loading="lazy"><figcaption>Crepúsculo na Estação</figcaption></figure>
+<figure><img src="assets/interior-patio-panorama-dia.jpg" alt="Pátio interno e área de convivência" loading="lazy"><figcaption>Pátio & convivência</figcaption></figure>
+<figure><img src="assets/quarto-casal-preparado.jpg" alt="Quarto preparado com cama arrumada e luz natural" loading="lazy"><figcaption>Quarto preparado</figcaption></figure>
+<figure><img src="assets/quarto-detalhe-preparado.jpg" alt="Detalhe da acomodação com enxoval preparado" loading="lazy"><figcaption>Conforto & detalhes</figcaption></figure>
+<figure><img src="assets/banheiro-preparado.jpg" alt="Banheiro da acomodação preparado para o hóspede" loading="lazy"><figcaption>Banheiro privativo</figcaption></figure>
+</div></section>
+
+<section class="music" id="musica"><div class="music-copy"><p class="eyebrow light">MÚSICA AO VIVO · EXPERIÊNCIA AUTORAL</p><h2>Quando a natureza silencia,<br><em>a música acontece.</em></h2>
+<p>Na Estação Rural, a experiência pode ir além da hospedagem. Imagine o fim de tarde ganhando novas cores, a noite chegando devagar e a música ao vivo criando a trilha sonora de momentos especiais.</p>
+<p>Apresentações intimistas, voz, violão e repertório cuidadosamente escolhido para acompanhar o ambiente — do encontro entre amigos ao jantar a dois. E, em datas especiais, o universo contemplativo do <strong>Crepúsculo Sessions</strong>, uma experiência musical que celebra a paisagem e a chegada da primeira luz.</p>
+<a class="btn gold" id="musicWa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar programação musical</a></div><img src="assets/exterior-piscina-crepusculo.jpg" alt="Crepúsculo na Estação Rural, cenário para música ao vivo" loading="lazy"></section>
+
+<section class="cta"><p class="eyebrow">SUA PRÓXIMA HISTÓRIA COMEÇA AQUI</p><h2>Tem um lugar esperando<br><em>por você.</em></h2><a class="btn primary" href="#reservar">Fazer orçamento / pré-reserva</a></section>
+</main>
+
+<footer class="footer"><a class="brand" href="#inicio"><img src="assets/logo-estacao-rural.png" alt="Estação Rural"><span><b>ESTAÇÃO RURAL</b><small>NATUREZA & HOSPITALIDADE</small></span></a><p>Um lugar para desacelerar e viver momentos extraordinários.</p><a class="fw" id="footWa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp: (11) 97371-0496</a><small>© <span id="yr"></span> Estação Rural · Todos os direitos reservados.</small></footer>
+
+<a class="wa" id="floatWa" href="#" target="_blank" rel="noopener" aria-label="Falar com a Estação Rural pelo WhatsApp"><svg><use href="#wa"/></svg><span>Fale conosco</span></a>
+
+<div class="ov" id="ov" aria-hidden="true"><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dT"><button class="x" aria-label="Fechar">×</button><img id="dI" src="" alt=""><div class="dlg-copy"><p class="eyebrow" id="dK"></p><h2 id="dT"></h2><div id="dX"></div><div class="mini" id="dM"></div><div id="dC"></div></div></div></div>
+<div class="lb" id="lb" aria-hidden="true"><button class="c" aria-label="Fechar">×</button><button class="p" aria-label="Anterior">‹</button><img id="lI" src="" alt=""><button class="n" aria-label="Próxima">›</button><p id="lP"></p></div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const PHONE='5511973710496';
+const wa=m=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(m);
+const A='assets/';
+$('#floatWa').href=wa('Olá! Gostaria de informações sobre a Estação Rural.');
+$('#footWa').href=wa('Olá! Gostaria de informações sobre a Estação Rural.');
+$('#musicWa').href=wa('Olá! Quero saber sobre a programação de música ao vivo na Estação Rural.');
+$('#yr').textContent=new Date().getFullYear();
+
+// Menu mobile
+const nav=$('#nav'),mb=$('#menu');
+mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$$('#nav a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded',false)});
+
+// Dados
+const stays={
+quartos:{t:'Quartos & suítes',k:'POUSADA',kind:'Quarto / suíte',img:A+'quarto-casal-preparado.jpg',alt:'Quarto de casal preparado',d:'Conforto e acolhimento para descansar depois de um dia de experiências.',ph:['quarto-casal-preparado','quarto-detalhe-preparado','banheiro-preparado'],x:'<p>Um espaço acolhedor para descansar com conforto, privacidade e tranquilidade. Depois de um dia ao ar livre, aproveite o aconchego de uma acomodação preparada para desacelerar.</p><p>Conheça os ambientes, escolha a melhor configuração para sua viagem e consulte a disponibilidade para as datas desejadas.</p>'},
+camping:{t:'Camping',k:'NATUREZA',kind:'Camping',img:A+'exterior-varanda-dia.jpg',alt:'Área verde da propriedade',d:'Uma experiência ao ar livre para quem prefere montar sua própria barraca.',ph:['exterior-varanda-dia','exterior-piscina-dia','interior-patio-dia'],x:'<p>Para quem gosta de acordar com o ar puro da montanha e viver a viagem mais perto da natureza. O camping convida a montar sua barraca, aproveitar os espaços ao ar livre e compartilhar bons momentos.</p><p>Uma opção leve e descomplicada para quem busca liberdade, contato com a paisagem e uma pausa na rotina.</p>'},
+motorhome:{t:'Área para motorhomes',k:'ESTRADA & LIBERDADE',kind:'Motorhome',img:A+'exterior-sede-crepusculo.jpg',alt:'Área externa ao entardecer',d:'Um ponto de apoio para viajantes que exploram a região com a própria casa.',ph:['exterior-sede-crepusculo','exterior-varanda-dia','exterior-piscina-dia'],x:'<p>Viaje no seu próprio ritmo e encontre um ponto de apoio para descansar durante o caminho. A área para motorhomes foi pensada para receber quem explora a região com a própria casa sobre rodas.</p><p>Consulte previamente a estrutura disponível, as condições de acesso e a disponibilidade para o período.</p>'}};
+const exps=[
+{id:'piscina',t:'Piscina & descanso',s:'Um mergulho, uma boa conversa e tempo livre para aproveitar.',i:'☼',img:'exterior-piscina-dia',x:'<p>Um mergulho, uma pausa ao sol e o tempo passando sem pressa. A piscina é um convite para relaxar, respirar o ar puro das montanhas e aproveitar a paisagem com calma.</p>'},
+{id:'cavalo',t:'Passeios a cavalo',s:'Explore a paisagem rural em uma experiência para apreciar o caminho.',i:'♘',img:'exterior-varanda-dia',x:'<p>O passeio a cavalo aproxima você da paisagem rural e cria uma conexão especial com o animal. Um convite para observar o caminho, sentir o ritmo da natureza e viver o campo de outro jeito.</p>'},
+{id:'tenis',t:'Tênis & movimento',s:'Uma partida entre amigos para colocar o corpo em movimento.',i:'⌁',img:'exterior-sede-crepusculo',x:'<p>Movimentar o corpo faz bem: uma partida descontraída, diversão entre amigos e aquele prazer de estar ativo ao ar livre. Uma experiência para combinar energia, saúde e convivência.</p>'},
+{id:'pesca',t:'Pesca & natureza',s:'Desacelere e aproveite o entorno em contato com a natureza.',i:'♧',img:'exterior-piscina-crepusculo',x:'<p>Pescar é desacelerar, observar e estar presente. Aproveite o silêncio, a paisagem e a tranquilidade de um momento simples em contato com a natureza.</p>'},
+{id:'luau',t:'Luau & música ao vivo',s:'Noites especiais com música, encontros e atmosfera acolhedora.',i:'♫',img:'restaurante-crepusculo',x:'<p>Quando a noite chega, a música cria o clima para encontros especiais. Voz, violão, boa companhia e a atmosfera acolhedora da vida no campo transformam a noite em memória.</p>'},
+{id:'campo',t:'Vida no campo',s:'Contato com animais, paisagem rural e momentos ao ar livre.',i:'✧',img:'interior-patio-dia',x:'<p>Descubra o prazer das pequenas coisas: paisagem aberta, ar puro, contato com os animais e tempo para estar junto. Uma experiência para reconectar com a simplicidade e o ritmo da natureza.</p>'}];
+
+// Renderização: hospedagem e cartões-postais
+$('#stays').innerHTML=Object.entries(stays).map(([k,s])=>`<button class="stay" data-stay="${k}" aria-label="Conhecer ${s.t}"><img src="${s.img}" alt="${s.alt}" loading="lazy"><span class="stay-body" style="display:block"><span class="tag">${s.k}</span><h3>${s.t}</h3><p>${s.d}</p><span class="more">Conhecer →</span></span></button>`).join('');
+$('#pcs').innerHTML=exps.map((e,n)=>`<div class="pc" data-exp="${e.id}"><div class="pc-in"><div class="pc-f" role="button" tabindex="0" aria-pressed="false" aria-label="Virar cartão: ${e.t}"><span class="stamp" aria-hidden="true">${e.i}</span><span class="pm" aria-hidden="true">ESTAÇÃO<br>RURAL<br>·</span><img src="${A+e.img}.jpg" alt="${e.t}" loading="lazy"><span><small>CARTÃO POSTAL Nº ${String(n+1).padStart(2,'0')}</small><h3>${e.t}</h3><p>${e.s}</p><span class="flip">Virar o cartão ↻</span></span></div><div class="pc-b" inert aria-hidden="true"><small>VIVA A ESTAÇÃO</small><h3>${e.t}</h3>${e.x}<div class="acts"><a class="btn primary" style="background:#1f8a52" href="${wa('Olá! Quero saber mais sobre a experiência "'+e.t+'" na Estação Rural.')}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Perguntar pelo WhatsApp</a><a class="btn primary" href="#agenda">Ver agenda</a><button type="button" class="back">↻ Voltar</button></div></div></div></div>`).join('');
+
+// Janela (hospedagem e verso do cartão-postal)
+const ov=$('#ov');
+const open=(el)=>{el.classList.add('open');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';el.querySelector('.x,.c')?.focus()};
+const close=(el)=>{el.classList.remove('open');el.setAttribute('aria-hidden','true');document.body.style.overflow=''};
+ov.querySelector('.x').onclick=()=>close(ov);ov.onclick=e=>{if(e.target===ov)close(ov)};
+const wbtn=(t,m)=>`<a class="btn primary" style="background:#1f8a52" href="${wa(m)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>${t}</a>`;
+$$('[data-stay]').forEach(b=>b.onclick=()=>{const s=stays[b.dataset.stay];
+ $('#dI').src=s.img;$('#dI').alt=s.alt;$('#dK').textContent='HOSPEDAGEM ESTAÇÃO RURAL';$('#dT').textContent=s.t;$('#dX').innerHTML=s.x;
+ $('#dM').style.display='';$('#dM').innerHTML=s.ph.map((p,i)=>`<button type="button" aria-label="Ver foto ${i+1}"><img src="${A+p}.jpg" alt="${s.t} — foto ${i+1}"></button>`).join('');
+ $$('#dM button').forEach(x=>x.onclick=()=>{$('#dI').src=x.querySelector('img').src});
+ $('#dC').innerHTML=`<a class="btn primary" href="#reservar" id="goRes">Consultar disponibilidade</a>`;
+ $('#goRes').onclick=()=>{$('#kd').value=s.kind;close(ov)};open(ov)});
+$$('.pc').forEach(c=>{const f=c.querySelector('.pc-f'),b=c.querySelector('.pc-b'),bk=b.querySelector('.back');
+ const set=on=>{c.classList.toggle('flipped',on);f.setAttribute('aria-pressed',on);f.inert=on;b.inert=!on;b.setAttribute('aria-hidden',!on);(on?bk:f).focus({preventScroll:true})};
+ f.onclick=()=>set(true);f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();set(true)}};
+ bk.onclick=e=>{e.stopPropagation();set(false)};
+ b.onclick=e=>{if(!e.target.closest('a,button'))set(false)}});
+
+// Reserva → WhatsApp
+const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const br=s=>s.split('-').reverse().join('/');
+const td=new Date(),tm=new Date(td);tm.setDate(td.getDate()+1);
+$('#ci').min=iso(td);$('#ci').value=iso(td);$('#co').min=iso(tm);$('#co').value=iso(tm);
+$('#ci').onchange=()=>{const d=new Date($('#ci').value+'T12:00:00');d.setDate(d.getDate()+1);$('#co').min=iso(d);if($('#co').value<iso(d))$('#co').value=iso(d)};
+$('#send').onclick=()=>{const ci=$('#ci').value,co=$('#co').value;
+ if(!ci||!co||co<=ci){$('#err').style.display='block';return}$('#err').style.display='none';
+ const m=`Olá! Gostaria de consultar disponibilidade na Estação Rural:\n• Acomodação: ${$('#kd').value}\n• Check-in: ${br(ci)}\n• Check-out: ${br(co)}\n• Hóspedes: ${$('#gu').value}\n\nPode me passar valores e condições?`;
+ window.open(wa(m),'_blank','noopener')};
+
+// Carrossel de sessões
+const sl=[
+{t:'Crepúsculo<br><em>Sessions.</em>',x:'Quando a noite encontra o dia, a música encontra a natureza. Uma experiência contemplativa, com paisagem, silêncio e o espetáculo do céu.',i:'exterior-piscina-crepusculo',a:'Crepúsculo Sessions na Estação Rural',h:'eventos/crepusculo-sessions.html'},
+{t:'Luau<br><em>Sessions.</em>',x:'Uma noite para reunir pessoas, música e natureza. O clima acolhedor do luau transforma o encontro em uma experiência para guardar na memória.',i:'restaurante-crepusculo',a:'Luau Sessions na Estação Rural',h:'eventos/luau-sessions.html'},
+{t:'Tardezinha<br><em>Sessions.</em>',x:'A luz suave do fim de tarde, boa música e tempo para aproveitar. Um encontro descontraído para celebrar a paisagem e a companhia.',i:'exterior-varanda-dia',a:'Tardezinha Sessions na Estação Rural',h:'eventos/tardezinha-sessions.html'}];
+let si=0,tm2;const sc=$('#sessions');
+const draw=()=>{const d=sl[si];$('#sTitle').innerHTML=d.t;$('#sText').textContent=d.x;$('#sImg').src=A+d.i+'.jpg';$('#sImg').alt=d.a;$('#sLink').href=d.h;$$('[data-d]').forEach((b,i)=>b.setAttribute('aria-current',i===si))};
+const go=n=>{si=(n+sl.length)%sl.length;draw();run()};
+const run=()=>{clearInterval(tm2);tm2=setInterval(()=>{si=(si+1)%sl.length;draw()},15000)};
+$$('[data-d]').forEach(b=>b.onclick=()=>go(+b.dataset.d));$('#sPrev').onclick=()=>go(si-1);$('#sNext').onclick=()=>go(si+1);
+sc.onmouseenter=()=>clearInterval(tm2);sc.onmouseleave=run;
+let sx=null;sc.addEventListener('touchstart',e=>{sx=e.changedTouches[0].clientX},{passive:true});
+sc.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50)go(si+(dx<0?1:-1))},{passive:true});
+draw();run();
+
+// Galeria ampliada
+const figs=$$('#gal figure'),lb=$('#lb');let gi=0,gx=null;
+const show=i=>{gi=(i+figs.length)%figs.length;const im=figs[gi].querySelector('img');$('#lI').src=im.src;$('#lI').alt=im.alt;$('#lP').textContent=figs[gi].querySelector('figcaption').textContent};
+figs.forEach((f,i)=>{f.tabIndex=0;f.setAttribute('role','button');const g=()=>{show(i);open(lb)};f.onclick=g;f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g()}}});
+lb.querySelector('.c').onclick=()=>close(lb);lb.querySelector('.p').onclick=()=>show(gi-1);lb.querySelector('.n').onclick=()=>show(gi+1);
+lb.addEventListener('touchstart',e=>{gx=e.changedTouches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(gx===null)return;const dx=e.changedTouches[0].clientX-gx;gx=null;if(Math.abs(dx)>45)show(gi+(dx<0?1:-1))},{passive:true});
+document.addEventListener('keydown',e=>{if(lb.classList.contains('open')){if(e.key==='Escape')close(lb);if(e.key==='ArrowRight')show(gi+1);if(e.key==='ArrowLeft')show(gi-1)}else if(e.key==='Escape')close(ov)});
+})();
+</script>
+</body>
+</html>
