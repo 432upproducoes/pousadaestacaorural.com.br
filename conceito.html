@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#19372b">
 <title>Estação Rural | Natureza, hospitalidade e experiências</title>
 <meta name="description" content="Estação Rural — hospedagem, camping, motorhomes e experiências em contato com a natureza. Faça seu orçamento pelo WhatsApp.">
-<meta property="og:title" content="Estação Rural | Natureza, hospitalidade e experiências"><meta property="og:description" content="Um lugar para desacelerar. Quartos, camping, motorhomes e experiências ao ar livre."><meta property="og:image" content="assets/exterior-piscina-dia.jpg"><meta property="og:type" content="website">
+<meta property="og:title" content="Estação Rural | Natureza, hospitalidade e experiências"><meta property="og:description" content="Um lugar para desacelerar. Suítes, camping, motorhomes e experiências ao ar livre."><meta property="og:image" content="assets/exterior-piscina-dia.jpg"><meta property="og:type" content="website">
 <link rel="icon" href="assets/logo-estacao-rural.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
@@ -48,6 +48,43 @@
 .hero{height:640px;min-height:0}.hero-copy{margin:0 7%}.hero-caption{font-size:7px}.intro{grid-template-columns:1fr;padding:65px 7% 45px;gap:18px}.photo-grid{padding:0 7% 65px;grid-template-columns:1fr}.photo-grid .large{height:270px}.photo-side{grid-template-columns:1fr 1fr;grid-template-rows:1fr}.photo-side img{height:170px}.photo-caption{font-size:16px}.section{padding:62px 7%}.booking{padding:18px}.stays{grid-template-columns:1fr}.stay img{height:220px}.session,.music{grid-template-columns:1fr}.session>img{height:260px;min-height:260px}.session-copy{padding:50px 7%}.music>img{min-height:240px;max-height:260px;order:-1}.music-copy{padding:48px 7%}.event{grid-template-columns:1fr;gap:4px}.event .t{text-align:left}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:170px}.footer{display:block}.footer p,.footer .fw{margin:18px 0}.dlg{grid-template-columns:1fr}.dlg>img{min-height:210px;max-height:260px}.mini img{height:60px}.lb{padding:55px 10px 75px}.lb button{width:38px;height:46px}.wa{height:60px;padding:0 18px 0 12px;font-size:12px}.wa svg{width:32px;height:32px}.pc-f{grid-template-columns:40% 1fr;gap:12px;padding:12px}.pc-b{padding:16px 14px}.pc h3{font-size:20px}.pc p{font-size:11px}}
 @media(max-width:380px){.pc-f{grid-template-columns:1fr}.pc small{padding-right:0}.pm{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.stays{grid-template-columns:repeat(4,1fr)}@media(max-width:1100px){.stays{grid-template-columns:1fr 1fr}}@media(max-width:560px){.stays{grid-template-columns:1fr}}
+.badge{display:inline-block;font-size:9px;font-weight:700;letter-spacing:.14em;padding:4px 9px;border:1px solid;margin:0 0 10px;color:#8a5a14;background:#fff6dc;font-style:normal}
+.badge.inc{color:#1d5c3a;background:#e4f2e8}
+.fly.pc{position:fixed!important;z-index:110;transform:none!important;perspective:1600px;cursor:default;transition:none}
+.fly .pc-in{display:block;width:100%;height:100%;transition:none}
+.fly .pc-f,.fly .pc-b{position:absolute;inset:0;overflow:hidden}
+.fly .pc-f{align-content:center}
+.fly .pc-b{overflow:auto;justify-content:flex-start;padding:clamp(20px,5vw,44px)}.fly .pc-b>*{flex:none}.fly .pc-b h3{font-size:clamp(28px,5vw,40px)}.fly .pc-b p{font-size:15px;line-height:1.8}.fly .pc-b img{aspect-ratio:16/9;margin-bottom:20px;transform:rotate(-1deg)}
+.fly.landed .pc-in{transform:none!important;transform-style:flat}.fly.landed .pc-f{display:none}.fly.landed .pc-b{transform:none}
+.pc:not(.fly) .pc-b{display:none}
+.veil{position:fixed;inset:0;z-index:105;background:#0d2119e6;opacity:0;transition:opacity .5s}.veil.on{opacity:1}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);padding:22px;font-size:13px}.card h3{font:500 22px var(--serif);color:var(--forest);margin:0 0 10px}.card ul{padding-left:18px;margin:8px 0}
+.tbl{width:100%;border-collapse:collapse;background:#fff;font-size:13px}.tbl th,.tbl td{border:1px solid var(--line);padding:10px 12px;text-align:left}.tbl th{background:var(--sage)}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:760px){.tables{grid-template-columns:1fr}}
+.field input,.field select{width:100%}.field input[type=text]{padding:0 12px;height:52px;border:1px solid var(--line);background:#fff}
+.field input[type=date]{display:block;width:100%;max-width:100%;min-width:0;height:52px;line-height:normal;text-align:left;-webkit-appearance:none;appearance:none;background-color:#fff;margin:0}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em;margin:0}
+.field input[type=date]::-webkit-calendar-picker-indicator{margin:0}
+.check{display:flex;gap:8px;align-items:center;margin-top:14px;font-size:13px}
+.quote{margin-top:18px;background:var(--sage);padding:18px;font-size:13px}.quote div{display:flex;justify-content:space-between;gap:14px;padding:3px 0}.quote .tot{font:600 24px var(--serif);border-top:1px solid #0002;margin-top:8px;padding-top:10px}
+.bk-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.bk-h h3{margin:0}
+.booking .btn.sm{width:auto;margin:0;padding:11px 15px}.btn.ghost{border-color:var(--forest);color:var(--forest);background:transparent}
+.dlg.tv{grid-template-columns:1fr;padding:clamp(22px,4vw,38px);width:min(860px,100%)}.dlg.tv h2{font:500 clamp(26px,4vw,36px)/1.1 var(--serif);color:var(--forest);margin:0 0 16px;padding-right:40px}.dlg.tv .tables{margin-top:0}
+.pc:not(.fly){display:flex}.pc:not(.fly) .pc-in{flex:1;min-width:0}.pcs{grid-auto-rows:1fr}
+.pc:not(.fly) .pc-f p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.field input[type=date]{display:flex;align-items:center;padding:0 12px}
+.field input[type=date]::-webkit-date-and-time-value{text-align:left;height:auto;min-height:0;margin:0;padding:0;line-height:normal}
+.field input[type=date]::-webkit-datetime-edit{padding:0;line-height:normal}
+.btn.sm{padding:11px 15px}
+.head-r{display:flex;flex-direction:column;align-items:flex-end;gap:14px;max-width:390px}.head-r p{color:var(--muted);font-size:14px;line-height:1.9;margin:0}.head-r .btn{width:auto}
+@media(max-width:900px){.head-r{align-items:flex-start;max-width:none;margin-top:14px}}
+.hist{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:52px 9%;border-top:1px solid var(--line)}.hist .title{font-size:clamp(28px,3.4vw,42px)}.hist .btn{flex:none}.btn svg[viewBox]{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.hist{flex-direction:column;align-items:flex-start;padding:44px 7%}}
+@media(min-width:761px){.pc:not(.fly) .pc-f h3{padding-right:96px}}
+.dlg.tv p.hp{color:var(--muted);font-size:14px;line-height:1.85;margin:0 0 14px}
+.narrow{max-width:720px;margin:0 auto}.narrow p{color:var(--muted)}
 </style>
 </head>
 <body>
@@ -55,7 +92,7 @@
 
 <header class="header"><a class="brand" href="#inicio"><img src="assets/logo-estacao-rural.png" alt="Estação Rural"><span><b>ESTAÇÃO RURAL</b><small>NATUREZA & HOSPITALIDADE</small></span></a>
 <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
-<nav class="nav" id="nav"><a href="#acomodacoes">Hospedagem</a><a href="#experiencias">Experiências</a><a href="#agenda">Agenda</a><a href="#galeria">Galeria</a><a class="navcta" href="#reservar">Reservar a data</a></nav></header>
+<nav class="nav" id="nav"><a href="#acomodacoes">Hospedagem</a><a href="#experiencias">Experiências</a><a href="#gastronomia">Gastronomia</a><a href="#localizacao">Localização</a><a href="#agenda">Agenda</a><a href="#galeria">Galeria</a><a class="navcta" href="#reservar">Reservar a data</a></nav></header>
 
 <main>
 <section class="hero" id="inicio"><img src="assets/exterior-piscina-dia.jpg" alt="Vista da piscina, deck e sede da Estação Rural em dia ensolarado" fetchpriority="high">
@@ -66,17 +103,40 @@
 
 <section class="photo-grid"><div class="large"><img src="assets/interior-corredor-dia.jpg" alt="Corredor e área de convivência da Estação Rural" loading="lazy" style="height:100%"></div><div class="photo-side"><img src="assets/interior-patio-dia.jpg" alt="Pátio e área de convivência iluminados pelo sol" loading="lazy"><div class="photo-caption"><small>ARQUITETURA, NATUREZA E ACOLHIMENTO</small>Espaços para aproveitar cada momento.</div></div></section>
 
-<section class="section alt" id="acomodacoes"><div class="head"><div><p class="eyebrow">ESCOLHA COMO QUER VIVER A ESTAÇÃO</p><h2 class="title">Sua estadia,<br><em>do seu jeito.</em></h2></div><p>Quartos, suítes, camping e motorhomes. Toque em cada opção para conhecer e consulte a disponibilidade para as suas datas.</p></div>
+<section class="hist" id="historia"><div><p class="eyebrow">NOSSA HISTÓRIA</p><h2 class="title">Antigas baias de cavalos,<br><em>hoje suítes.</em></h2></div><button type="button" class="btn ghost" id="hsBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10.3 5.2 8 4.6 4 4.6v13c4 0 6.3.6 8 1.9 1.7-1.3 4-1.9 8-1.9v-13c-4 0-6.3.6-8 1.9z"/><path d="M12 6.5v13"/></svg>Ler a história da pousada</button></section>
+
+<section class="cta" id="natal-destaque"><h2>Ceia de Natal<br><em>na Estação.</em></h2><p>Música ao vivo e celebração a partir das 21h, aberta a hóspedes e visitantes.</p><a class="btn primary" href="natal.html">Conhecer a ceia</a></section>
+
+<section class="section alt" id="acomodacoes"><div class="head"><div><p class="eyebrow">ESCOLHA COMO QUER VIVER A ESTAÇÃO</p><h2 class="title">Sua estadia,<br><em>do seu jeito.</em></h2></div><p>6 suítes duplas, 2 triplas e 1 quádrupla (adaptável para 5 com cama adicional), além de camping, motorhome e day use. Toque em cada opção para conhecer e consulte a disponibilidade para as suas datas.</p></div>
 <div class="stays" id="stays"></div></section>
 
 <section class="section" id="reservar"><div class="head"><div><p class="eyebrow">RESERVA DIRETA</p><h2 class="title">Sua próxima estadia<br><em>começa aqui.</em></h2></div><p>Escolha a modalidade, informe as datas e envie sua solicitação. Nossa equipe responde pelo WhatsApp.</p></div>
-<div class="booking"><h3>Consultar orçamento e disponibilidade</h3>
-<div class="fields"><div class="field"><label for="ci">Check-in</label><input type="date" id="ci"></div><div class="field"><label for="co">Check-out</label><input type="date" id="co"></div><div class="field"><label for="gu">Hóspedes</label><select id="gu"><option>1 hóspede</option><option selected>2 hóspedes</option><option>3 hóspedes</option><option>4 hóspedes</option><option>5 hóspedes</option><option>6 ou mais hóspedes</option></select></div><div class="field"><label for="kd">Acomodação</label><select id="kd"><option>Quarto / suíte</option><option>Cabana</option><option>Camping</option><option>Motorhome</option></select></div></div>
+<div class="booking"><div class="bk-h"><h3>Pré-orçamento e pré-reserva</h3><button type="button" class="btn ghost sm" id="tvBtn">Valores &amp; condições</button></div>
+<div class="fields">
+<div class="field"><label for="nm">Seu nome</label><input type="text" id="nm" autocomplete="name"></div>
+<div class="field"><label for="kd">Modalidade</label><select id="kd"><option>Suíte</option><option>Camping</option><option>Motorhome</option><option>Day use</option></select></div>
+<div class="field"><label for="ci" id="ciL">Check-in</label><input type="date" id="ci"></div>
+<div class="field" id="coF"><label for="co">Check-out</label><input type="date" id="co"></div>
+<div class="field"><label for="ad">Adultos</label><select id="ad"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></div>
+<div class="field"><label for="ch">Crianças (até 10 anos)</label><select id="ch"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></div>
+<div class="field"><label for="pg">Pagamento</label><select id="pg"><option>Pix</option><option>Dinheiro</option><option>Crédito</option><option>Débito</option></select></div>
+</div>
+<p class="note">Crianças de até 10 anos pagam meia na hospedagem.</p>
+<label class="check" id="cfF"><input type="checkbox" id="cf"> Incluir café da manhã avulso (R$ 30 durante a semana, R$ 40 no fim de semana, por pessoa)</label>
+<div class="quote" id="quote" aria-live="polite"></div>
 <p class="err" id="err" role="alert">O check-out precisa ser depois do check-in.</p>
-<button class="btn primary" id="send" style="background:#1f8a52"><svg><use href="#wa"/></svg>Solicitar pelo WhatsApp</button><p class="note">Nossa equipe confirmará a disponibilidade e as condições da estadia.</p></div></section>
+<button class="btn primary" id="send" style="background:#1f8a52"><svg><use href="#wa"/></svg>Enviar pré-reserva pelo WhatsApp</button>
+<p class="note">Os valores apresentados são referências para pré-orçamento. Consulte nossa equipe pelo WhatsApp para confirmar disponibilidade, condições especiais e descontos para sua estadia.</p></div></section>
 
-<section class="section alt" id="experiencias"><div class="head"><div><p class="eyebrow">VIVA A ESTAÇÃO</p><h2 class="title">Experiências que<br><em>ficam na memória.</em></h2></div><p>Mais motivos para chegar, permanecer e voltar. Toque no cartão para virar e ver mais. Atividades sujeitas à programação e confirmação.</p></div>
+<section class="section alt" id="experiencias"><div class="head"><div><p class="eyebrow">VIVA A ESTAÇÃO</p><h2 class="title">Experiências que<br><em>ficam na memória.</em></h2></div><p>Mais motivos para chegar, permanecer e voltar. Toque no cartão para virar e ver mais. INCLUSO indica atividade disponível aos hóspedes; CONSULTAR indica atividade sujeita à disponibilidade ou confirmação.</p></div>
 <div class="pcs" id="pcs"></div></section>
+
+<section class="section" id="gastronomia"><div class="head"><div><h2 class="title">Gastronomia de roça,<br><em>com autenticidade.</em></h2></div><div class="head-r"><button type="button" class="btn ghost sm" id="hrBtn">Horário de funcionamento</button><p>O restaurante também recebe visitantes que não estão hospedados.</p></div></div>
+<div class="cards">
+<div class="card"><h3>Café da manhã de roça</h3><p>Farto e autêntico: pernil desfiado, linguiça bragantina, ovos fritos, preparações quentes e frias com identidade rural.</p><p>Avulso: R$ 30 durante a semana e R$ 40 no fim de semana.</p></div>
+<div class="card"><h3>Espetaria</h3><p>Opções veganas, vegetarianas e carnívoras.</p><ul><li>Espetinho individual</li><li>Kit jantinha: arroz, feijão, macaxeira, vinagrete e farofa</li><li>Lanche: pão, vinagrete, queijo e espetinho</li><li>Salada: folhas, legumes, acompanhamentos nutritivos e espetinho</li></ul></div>
+<div class="card"><h3>Fogão a lenha</h3><p>Comida à vontade, com galinhada, feijoada e uma programação especial por mês.</p><p>Consulte datas pelo WhatsApp.</p></div>
+</div></section>
 
 <section class="session" id="sessions" aria-label="Experiências musicais em destaque"><img id="sImg" src="assets/exterior-piscina-crepusculo.jpg" alt="Crepúsculo Sessions na Estação Rural">
 <div class="session-copy"><p class="eyebrow light">EXPERIÊNCIAS MUSICAIS</p><h2 id="sTitle">Crepúsculo<br><em>Sessions.</em></h2><p id="sText"></p><a class="btn outline" id="sLink" href="eventos/crepusculo-sessions.html">Conhecer a experiência</a>
@@ -89,6 +149,7 @@
 <a class="event" href="eventos/arraia.html"><span class="d">JUNHO</span><span><h3>Arraiá da Estação</h3><p>Sabores típicos, música e encontro.</p></span><span class="t">FESTA JUNINA</span></a>
 <a class="event" href="eventos/ferias.html"><span class="d">JULHO</span><span><h3>Férias no Campo</h3><p>Atividades ao ar livre e experiências para famílias.</p></span><span class="t">FÉRIAS</span></a>
 <a class="event" href="eventos/luau-sessions.html"><span class="d">DATAS SELECIONADAS</span><span><h3>Luau & Crepúsculo Sessions</h3><p>Música, paisagem e encontros especiais.</p></span><span class="t">MÚSICA</span></a>
+<a class="event" href="natal.html"><span class="d">DEZEMBRO</span><span><h3>Ceia de Natal</h3><p>Gastronomia, música ao vivo e confraternização.</p></span><span class="t">NATAL</span></a>
 <a class="event" href="eventos/virada-estacao-rural.html"><span class="d">DEZEMBRO</span><span><h3>Virada Estação Rural</h3><p>Uma celebração de fim de ano e o primeiro nascer do sol do novo ano.</p></span><span class="t">RÉVEILLON</span></a>
 </div><p class="note">Consulte a agenda atualizada e as condições de cada experiência.</p></section>
 
@@ -100,7 +161,7 @@
 <figure><img src="assets/restaurante-dia.jpg" alt="Restaurante e área de refeições" loading="lazy"><figcaption>Restaurante</figcaption></figure>
 <figure><img src="assets/exterior-piscina-crepusculo.jpg" alt="Piscina ao crepúsculo" loading="lazy"><figcaption>Crepúsculo na Estação</figcaption></figure>
 <figure><img src="assets/interior-patio-panorama-dia.jpg" alt="Pátio interno e área de convivência" loading="lazy"><figcaption>Pátio & convivência</figcaption></figure>
-<figure><img src="assets/quarto-casal-preparado.jpg" alt="Quarto preparado com cama arrumada e luz natural" loading="lazy"><figcaption>Quarto preparado</figcaption></figure>
+<figure><img src="assets/quarto-casal-preparado.jpg" alt="Suíte preparada com cama arrumada e luz natural" loading="lazy"><figcaption>Suíte preparada</figcaption></figure>
 <figure><img src="assets/quarto-detalhe-preparado.jpg" alt="Detalhe da acomodação com enxoval preparado" loading="lazy"><figcaption>Conforto & detalhes</figcaption></figure>
 <figure><img src="assets/banheiro-preparado.jpg" alt="Banheiro da acomodação preparado para o hóspede" loading="lazy"><figcaption>Banheiro privativo</figcaption></figure>
 </div></section>
@@ -108,7 +169,11 @@
 <section class="music" id="musica"><div class="music-copy"><p class="eyebrow light">MÚSICA AO VIVO · EXPERIÊNCIA AUTORAL</p><h2>Quando a natureza silencia,<br><em>a música acontece.</em></h2>
 <p>Na Estação Rural, a experiência pode ir além da hospedagem. Imagine o fim de tarde ganhando novas cores, a noite chegando devagar e a música ao vivo criando a trilha sonora de momentos especiais.</p>
 <p>Apresentações intimistas, voz, violão e repertório cuidadosamente escolhido para acompanhar o ambiente — do encontro entre amigos ao jantar a dois. E, em datas especiais, o universo contemplativo do <strong>Crepúsculo Sessions</strong>, uma experiência musical que celebra a paisagem e a chegada da primeira luz.</p>
+<p>Entre as possibilidades estão luau, música ao vivo, intervenções artísticas durante o jantar e apresentações de dança clássica integradas à gastronomia.</p>
 <a class="btn gold" id="musicWa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar programação musical</a></div><img src="assets/exterior-piscina-crepusculo.jpg" alt="Crepúsculo na Estação Rural, cenário para música ao vivo" loading="lazy"></section>
+
+<section class="section alt" id="localizacao"><div class="head"><div><h2 class="title">Perto da cidade,<br><em>no ritmo do campo.</em></h2></div><p>A cerca de 2 km do centro de Bragança Paulista.</p></div>
+<div class="cards"><div class="card"><h3>Acesso fácil</h3><p>Chegue sem complicação e tenha a cidade por perto durante a estadia.</p></div><div class="card"><h3>Paisagem rural</h3><p>Natureza, tranquilidade e um horizonte de morros, com vista para a região da Pedra Grande de Atibaia.</p></div><div class="card"><h3>Estacionamento</h3><p>Estacionamento rotativo em área interna da propriedade, no pátio da pousada, iluminado e monitorado.</p></div></div></section>
 
 <section class="cta"><p class="eyebrow">SUA PRÓXIMA HISTÓRIA COMEÇA AQUI</p><h2>Tem um lugar esperando<br><em>por você.</em></h2><a class="btn primary" href="#reservar">Fazer orçamento / pré-reserva</a></section>
 </main>
@@ -117,6 +182,13 @@
 
 <a class="wa" id="floatWa" href="#" target="_blank" rel="noopener" aria-label="Falar com a Estação Rural pelo WhatsApp"><svg><use href="#wa"/></svg><span>Fale conosco</span></a>
 
+<div class="ov" id="tv" aria-hidden="true"><div class="dlg tv" role="dialog" aria-modal="true" aria-labelledby="tvT"><button class="x" aria-label="Fechar">×</button><div><h2 id="tvT">Valores e condições</h2>
+<div class="tables"><table class="tbl"><tr><th>Suíte, por diária</th><th>Valor</th></tr><tr><td>1 pessoa</td><td>R$ 200</td></tr><tr><td>2 pessoas (casal)</td><td>R$ 400</td></tr><tr><td>3 pessoas</td><td>R$ 600</td></tr><tr><td>4 pessoas</td><td>R$ 800</td></tr><tr><td>5 pessoas (cama adicional)</td><td>Consulte</td></tr></table>
+<table class="tbl"><tr><th>Condição</th><th>Benefício</th></tr><tr><td>Pix ou dinheiro</td><td>R$ 20 de desconto na diária</td></tr><tr><td>Crédito ou débito</td><td>Preço integral</td></tr><tr><td>3 diárias</td><td>5% de desconto</td></tr><tr><td>5 diárias ou mais</td><td>7% de desconto</td></tr><tr><td>Mensalistas</td><td>Consultar tabela específica</td></tr></table></div>
+<p class="note">Diárias das suítes incluem café da manhã para a ocupação contratada. Crianças de até 10 anos pagam meia (50% do valor por pessoa). Os descontos de pagamento (Pix ou dinheiro) e de permanência são somados. Os valores podem variar conforme dia da semana, procura, clima, períodos especiais e negociação; fins de semana de maior procura podem chegar a R$ 450 para casal.</p></div></div></div>
+
+<div class="ov" id="hr" aria-hidden="true"><div class="dlg tv" role="dialog" aria-modal="true" aria-labelledby="hrT"><button class="x" aria-label="Fechar">×</button><div><h2 id="hrT">Horário de funcionamento</h2><table class="tbl"><tr><th>Dia</th><th>Restaurante</th></tr><tr><td>Segunda a quarta</td><td>Café da manhã</td></tr><tr><td>Quinta-feira</td><td>Café da manhã e espetinhos a partir das 18h</td></tr><tr><td>Sexta-feira</td><td>Café da manhã e espetinhos a partir das 18h</td></tr><tr><td>Sábado</td><td>Café da manhã, almoço e jantar</td></tr><tr><td>Domingo</td><td>Café da manhã e espetinhos até 15h</td></tr></table><p class="note">O restaurante também recebe visitantes que não estão hospedados.</p></div></div></div>
+<div class="ov" id="hs" aria-hidden="true"><div class="dlg tv" role="dialog" aria-modal="true" aria-labelledby="hsT"><button class="x" aria-label="Fechar">×</button><div><h2 id="hsT">Uma história construída entre viagens, natureza e hospitalidade.</h2><p class="hp">A Pousada Estação Rural nasce de uma trajetória de descobertas, experiências e paixão por receber. Inspirada pelas vivências e viagens de seus atuais responsáveis, a propriedade ganha uma nova identidade, preservando suas raízes e valorizando o que o campo tem de mais especial: tranquilidade, natureza e momentos de convivência.</p><p class="hp">O espaço também guarda curiosidades de sua história. Há mais de duas décadas, a propriedade abrigava uma estrutura de equoterapia, e antigas baias de cavalos foram posteriormente adaptadas e transformadas em suítes.</p><p class="hp">Hoje, essa história se mistura a uma nova fase: um lugar para desacelerar, compartilhar experiências e descobrir os pequenos prazeres da vida no campo.</p></div></div></div>
 <div class="ov" id="ov" aria-hidden="true"><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dT"><button class="x" aria-label="Fechar">×</button><img id="dI" src="" alt=""><div class="dlg-copy"><p class="eyebrow" id="dK"></p><h2 id="dT"></h2><div id="dX"></div><div class="mini" id="dM"></div><div id="dC"></div></div></div></div>
 <div class="lb" id="lb" aria-hidden="true"><button class="c" aria-label="Fechar">×</button><button class="p" aria-label="Anterior">‹</button><img id="lI" src="" alt=""><button class="n" aria-label="Próxima">›</button><p id="lP"></p></div>
 
@@ -138,48 +210,108 @@ $$('#nav a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');mb.setAttrib
 
 // Dados
 const stays={
-quartos:{t:'Quartos & suítes',k:'POUSADA',kind:'Quarto / suíte',img:A+'quarto-casal-preparado.jpg',alt:'Quarto de casal preparado',d:'Conforto e acolhimento para descansar depois de um dia de experiências.',ph:['quarto-casal-preparado','quarto-detalhe-preparado','banheiro-preparado'],x:'<p>Um espaço acolhedor para descansar com conforto, privacidade e tranquilidade. Depois de um dia ao ar livre, aproveite o aconchego de uma acomodação preparada para desacelerar.</p><p>Conheça os ambientes, escolha a melhor configuração para sua viagem e consulte a disponibilidade para as datas desejadas.</p>'},
-camping:{t:'Camping',k:'NATUREZA',kind:'Camping',img:A+'exterior-varanda-dia.jpg',alt:'Área verde da propriedade',d:'Uma experiência ao ar livre para quem prefere montar sua própria barraca.',ph:['exterior-varanda-dia','exterior-piscina-dia','interior-patio-dia'],x:'<p>Para quem gosta de acordar com o ar puro da montanha e viver a viagem mais perto da natureza. O camping convida a montar sua barraca, aproveitar os espaços ao ar livre e compartilhar bons momentos.</p><p>Uma opção leve e descomplicada para quem busca liberdade, contato com a paisagem e uma pausa na rotina.</p>'},
-motorhome:{t:'Área para motorhomes',k:'ESTRADA & LIBERDADE',kind:'Motorhome',img:A+'exterior-sede-crepusculo.jpg',alt:'Área externa ao entardecer',d:'Um ponto de apoio para viajantes que exploram a região com a própria casa.',ph:['exterior-sede-crepusculo','exterior-varanda-dia','exterior-piscina-dia'],x:'<p>Viaje no seu próprio ritmo e encontre um ponto de apoio para descansar durante o caminho. A área para motorhomes foi pensada para receber quem explora a região com a própria casa sobre rodas.</p><p>Consulte previamente a estrutura disponível, as condições de acesso e a disponibilidade para o período.</p>'}};
+suites:{t:'Suítes',k:'POUSADA',kind:'Suíte',img:A+'quarto-casal-preparado.jpg',alt:'Suíte de casal preparada',d:'6 duplas, 2 triplas e 1 quádrupla. Café da manhã incluído.',ph:['quarto-casal-preparado','quarto-detalhe-preparado','banheiro-preparado'],x:'<p>Conforto, privacidade e tranquilidade depois de um dia ao ar livre.</p><p>6 suítes duplas, 2 triplas e 1 quádrupla, adaptável para cinco com cama adicional. Café da manhã incluído na diária.</p><p>Frigobar, ventilador, Smart TV (streaming, sem canais abertos), banheiro privativo e Wi-Fi. Bebidas do frigobar são cobradas separadamente.</p>'},
+camping:{t:'Camping',k:'NATUREZA',kind:'Camping',img:A+'exterior-varanda-dia.jpg',alt:'Área verde da propriedade',d:'Monte sua barraca e viva perto da natureza.',ph:['exterior-varanda-dia','exterior-piscina-dia','interior-patio-dia'],x:'<p>Banheiro com chuveiro quente, Wi-Fi, cozinha compartilhada, áreas externas da propriedade e contato com a natureza.</p><p>Café da manhã não incluído, disponível para compra à parte.</p>'},
+motorhome:{t:'Motorhome',k:'ESTRADA & LIBERDADE',kind:'Motorhome',img:A+'exterior-sede-crepusculo.jpg',alt:'Área externa ao entardecer',d:'Espaço compartilhado com o camping.',ph:['exterior-sede-crepusculo','exterior-varanda-dia','exterior-piscina-dia'],x:'<p>Espaço para motorhome com banheiro com chuveiro quente, Wi-Fi e acesso às áreas externas, em estrutura compartilhada com o camping.</p>'},
+dayuse:{t:'Day use',k:'UM DIA NA ESTAÇÃO',kind:'Day use',img:A+'exterior-piscina-dia.jpg',alt:'Piscina e área externa',d:'Passe o dia. Café da manhã não incluído.',ph:['exterior-piscina-dia','interior-patio-dia','restaurante-dia'],x:'<p>O day use não inclui café da manhã; a alimentação pode ser adquirida separadamente.</p><p>Atividades e espaços dependem das condições e disponibilidades da pousada.</p>'}};
 const exps=[
-{id:'piscina',t:'Piscina & descanso',s:'Um mergulho, uma boa conversa e tempo livre para aproveitar.',i:'☼',img:'exterior-piscina-dia',x:'<p>Um mergulho, uma pausa ao sol e o tempo passando sem pressa. A piscina é um convite para relaxar, respirar o ar puro das montanhas e aproveitar a paisagem com calma.</p>'},
-{id:'cavalo',t:'Passeios a cavalo',s:'Explore a paisagem rural em uma experiência para apreciar o caminho.',i:'♘',img:'exterior-varanda-dia',x:'<p>O passeio a cavalo aproxima você da paisagem rural e cria uma conexão especial com o animal. Um convite para observar o caminho, sentir o ritmo da natureza e viver o campo de outro jeito.</p>'},
-{id:'tenis',t:'Tênis & movimento',s:'Uma partida entre amigos para colocar o corpo em movimento.',i:'⌁',img:'exterior-sede-crepusculo',x:'<p>Movimentar o corpo faz bem: uma partida descontraída, diversão entre amigos e aquele prazer de estar ativo ao ar livre. Uma experiência para combinar energia, saúde e convivência.</p>'},
-{id:'pesca',t:'Pesca & natureza',s:'Desacelere e aproveite o entorno em contato com a natureza.',i:'♧',img:'exterior-piscina-crepusculo',x:'<p>Pescar é desacelerar, observar e estar presente. Aproveite o silêncio, a paisagem e a tranquilidade de um momento simples em contato com a natureza.</p>'},
-{id:'luau',t:'Luau & música ao vivo',s:'Noites especiais com música, encontros e atmosfera acolhedora.',i:'♫',img:'restaurante-crepusculo',x:'<p>Quando a noite chega, a música cria o clima para encontros especiais. Voz, violão, boa companhia e a atmosfera acolhedora da vida no campo transformam a noite em memória.</p>'},
-{id:'campo',t:'Vida no campo',s:'Contato com animais, paisagem rural e momentos ao ar livre.',i:'✧',img:'interior-patio-dia',x:'<p>Descubra o prazer das pequenas coisas: paisagem aberta, ar puro, contato com os animais e tempo para estar junto. Uma experiência para reconectar com a simplicidade e o ritmo da natureza.</p>'}];
+{id:'piscina',t:'Piscina & descanso',s:'Piscinas adulta e infantil com vista do alto do vale.',i:'☼',img:'exterior-piscina-dia',x:'<p>Relaxe em nossas piscinas adulta e infantil, em um cenário privilegiado no alto do vale, com uma vista encantadora para o horizonte de morros e a região da Pedra Grande de Atibaia. Um convite para desacelerar, contemplar a natureza e aproveitar cada momento.</p>'},
+{id:'cavalo',c:1,t:'Passeios a cavalo',s:'Explore a paisagem rural em uma experiência para apreciar o caminho.',i:'♘',img:'exterior-varanda-dia',x:'<p>O passeio a cavalo aproxima você da paisagem rural e cria uma conexão especial com o animal. Um convite para observar o caminho, sentir o ritmo da natureza e viver o campo de outro jeito.</p>'},
+{id:'tenis',t:'Beach Tênis',s:'Uma partida entre amigos, com uso mediante reserva.',i:'⌁',img:'exterior-sede-crepusculo',x:'<p>Uma partida descontraída, diversão entre amigos e o prazer de estar ativo ao ar livre. Uso mediante reserva.</p>'},
+{id:'pesca',t:'Pesca & natureza',s:'Pesca esportiva em um lago no meio da natureza.',i:'♧',img:'exterior-piscina-crepusculo',x:'<p>Descubra um refúgio natural em meio à vegetação, acessível por uma agradável trilha de aproximadamente 10 minutos. Um lago especial para a prática da pesca esportiva, onde o prazer está na experiência: pesque, contemple e devolva o peixe à natureza.</p><p>Não é pesque e pague: não é permitido levar os peixes.</p>'},
+{id:'luau',c:1,t:'Luau & música ao vivo',s:'Noites especiais com música, encontros e atmosfera acolhedora.',i:'♫',img:'restaurante-crepusculo',x:'<p>Quando a noite chega, a música cria o clima para encontros especiais. Voz, violão, boa companhia e a atmosfera acolhedora da vida no campo transformam a noite em memória.</p>'},
+{id:'campo',t:'Vida no campo',s:'Paisagens abertas, natureza e tempo para estar junto.',i:'✧',img:'interior-patio-dia',x:'<p>Redescubra o prazer das pequenas coisas. Paisagens abertas, natureza viva, animais silvestres e tempo para estar junto. Uma experiência para reconectar com a simplicidade do campo e o ritmo da natureza.</p><p>A fauna da região inclui esquilo, jacupemba, sagui, macaco sauá e tucano. Os avistamentos dependem da natureza.</p>'}];
 
 // Renderização: hospedagem e cartões-postais
 $('#stays').innerHTML=Object.entries(stays).map(([k,s])=>`<button class="stay" data-stay="${k}" aria-label="Conhecer ${s.t}"><img src="${s.img}" alt="${s.alt}" loading="lazy"><span class="stay-body" style="display:block"><span class="tag">${s.k}</span><h3>${s.t}</h3><p>${s.d}</p><span class="more">Conhecer →</span></span></button>`).join('');
-$('#pcs').innerHTML=exps.map((e,n)=>`<div class="pc" data-exp="${e.id}"><div class="pc-in"><div class="pc-f" role="button" tabindex="0" aria-pressed="false" aria-label="Virar cartão: ${e.t}"><span class="stamp" aria-hidden="true">${e.i}</span><span class="pm" aria-hidden="true">ESTAÇÃO<br>RURAL<br>·</span><img src="${A+e.img}.jpg" alt="${e.t}" loading="lazy"><span><small>CARTÃO POSTAL Nº ${String(n+1).padStart(2,'0')}</small><h3>${e.t}</h3><p>${e.s}</p><span class="flip">Virar o cartão ↻</span></span></div><div class="pc-b" inert aria-hidden="true"><small>VIVA A ESTAÇÃO</small><h3>${e.t}</h3>${e.x}<div class="acts"><a class="btn primary" style="background:#1f8a52" href="${wa('Olá! Quero saber mais sobre a experiência "'+e.t+'" na Estação Rural.')}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Perguntar pelo WhatsApp</a><a class="btn primary" href="#agenda">Ver agenda</a><button type="button" class="back">↻ Voltar</button></div></div></div></div>`).join('');
+const bd=e=>e.c?'<em class="badge">CONSULTAR</em>':'<em class="badge inc">INCLUSO</em>';
+$('#pcs').innerHTML=exps.map((e,n)=>`<div class="pc" data-exp="${e.id}"><div class="pc-in"><div class="pc-f" role="button" tabindex="0" aria-pressed="false" aria-label="Abrir cartão: ${e.t}"><span class="stamp" aria-hidden="true">${e.i}</span><span class="pm" aria-hidden="true">ESTAÇÃO<br>RURAL<br>·</span><img src="${A+e.img}.jpg" alt="${e.t}" loading="lazy"><span><small>CARTÃO POSTAL Nº ${String(n+1).padStart(2,'0')}</small><h3>${e.t}</h3>${bd(e)}<p>${e.s}</p><span class="flip">Abrir o cartão-postal ↻</span></span></div><div class="pc-b" inert aria-hidden="true"><img src="${A+e.img}.jpg" alt=""><small>VIVA A ESTAÇÃO</small><h3>${e.t}</h3><span>${bd(e)}</span>${e.x}<div class="acts"><a class="btn primary" style="background:#1f8a52" href="${wa('Olá! Quero saber mais sobre a experiência "'+e.t+'" na Estação Rural.')}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Perguntar pelo WhatsApp</a><a class="btn primary" href="#agenda">Ver agenda</a><button type="button" class="back">↻ Voltar</button></div></div></div></div>`).join('');
 
-// Janela (hospedagem e verso do cartão-postal)
-const ov=$('#ov');
+// Janelas (hospedagem, valores e condições)
+const ov=$('#ov'),tv=$('#tv'),hr=$('#hr'),hs=$('#hs');
 const open=(el)=>{el.classList.add('open');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';el.querySelector('.x,.c')?.focus()};
 const close=(el)=>{el.classList.remove('open');el.setAttribute('aria-hidden','true');document.body.style.overflow=''};
 ov.querySelector('.x').onclick=()=>close(ov);ov.onclick=e=>{if(e.target===ov)close(ov)};
-const wbtn=(t,m)=>`<a class="btn primary" style="background:#1f8a52" href="${wa(m)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>${t}</a>`;
+tv.querySelector('.x').onclick=()=>close(tv);tv.onclick=e=>{if(e.target===tv)close(tv)};$('#tvBtn').onclick=()=>open(tv);hr.querySelector('.x').onclick=()=>close(hr);hr.onclick=e=>{if(e.target===hr)close(hr)};$('#hrBtn').onclick=()=>open(hr);hs.querySelector('.x').onclick=()=>close(hs);hs.onclick=e=>{if(e.target===hs)close(hs)};$('#hsBtn').onclick=()=>open(hs);
 $$('[data-stay]').forEach(b=>b.onclick=()=>{const s=stays[b.dataset.stay];
  $('#dI').src=s.img;$('#dI').alt=s.alt;$('#dK').textContent='HOSPEDAGEM ESTAÇÃO RURAL';$('#dT').textContent=s.t;$('#dX').innerHTML=s.x;
  $('#dM').style.display='';$('#dM').innerHTML=s.ph.map((p,i)=>`<button type="button" aria-label="Ver foto ${i+1}"><img src="${A+p}.jpg" alt="${s.t} — foto ${i+1}"></button>`).join('');
  $$('#dM button').forEach(x=>x.onclick=()=>{$('#dI').src=x.querySelector('img').src});
  $('#dC').innerHTML=`<a class="btn primary" href="#reservar" id="goRes">Consultar disponibilidade</a>`;
- $('#goRes').onclick=()=>{$('#kd').value=s.kind;close(ov)};open(ov)});
-$$('.pc').forEach(c=>{const f=c.querySelector('.pc-f'),b=c.querySelector('.pc-b'),bk=b.querySelector('.back');
- const set=on=>{c.classList.toggle('flipped',on);f.setAttribute('aria-pressed',on);f.inert=on;b.inert=!on;b.setAttribute('aria-hidden',!on);(on?bk:f).focus({preventScroll:true})};
- f.onclick=()=>set(true);f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();set(true)}};
- bk.onclick=e=>{e.stopPropagation();set(false)};
- b.onclick=e=>{if(!e.target.closest('a,button'))set(false)}});
+ $('#goRes').onclick=()=>{$('#kd').value=s.kind;paint();close(ov)};open(ov)});
+// Cartão-postal: sai do lugar, gira e voa até a tela; ao fechar, volta
+let flying=null;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const box=r=>({left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});
+const target=()=>{const vw=document.documentElement.clientWidth,vh=innerHeight,m=vw<600?10:32,w=Math.min(760,vw-2*m),h=vh-2*m;return{left:(vw-w)/2,top:m,width:w,height:h}};
+function openCard(c){
+ if(flying)return;
+ const f=c.querySelector('.pc-f'),v=document.createElement('div'),el=document.createElement('div');
+ v.className='veil';el.className='pc fly';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',c.querySelector('h3').textContent);
+ el.innerHTML='<div class="pc-in"><div class="pc-f">'+f.innerHTML+'</div><div class="pc-b">'+c.querySelector('.pc-b').innerHTML+'</div></div>';
+ const from=c.getBoundingClientRect(),to=box(target());
+ Object.assign(el.style,to);document.body.append(v,el);
+ const others=[...document.body.children].filter(n=>n!==el&&n!==v&&!n.inert&&n.tagName!=='SCRIPT');others.forEach(n=>n.inert=true);
+ document.body.style.overflow='hidden';c.style.visibility='hidden';
+ const inner=el.firstChild,o={duration:still?1:850,easing:'cubic-bezier(.4,.1,.2,1)',fill:'both'};
+ const a=el.animate([box(from),{...box({left:(from.left+parseFloat(to.left))/2,top:(from.top+parseFloat(to.top))/2-30,width:(from.width+parseFloat(to.width))/2,height:(from.height+parseFloat(to.height))/2})},to],o);
+ const r=inner.animate([{transform:'rotateY(0deg)'},{transform:'rotateY(180deg)'}],o);
+ requestAnimationFrame(()=>v.classList.add('on'));
+ const st=flying={c,el,v,a,r,others,closing:false};
+ a.onfinish=()=>{if(st.closing)return;el.classList.add('landed');el.querySelector('.back').focus({preventScroll:true})};
+ v.onclick=closeCard;
+ el.onclick=e=>{const link=e.target.closest('a[href^="#"]');if(link){e.preventDefault();closeCard(()=>document.querySelector(link.getAttribute('href')).scrollIntoView())}else if(!e.target.closest('a'))closeCard()};
+}
+function closeCard(then){
+ const st=flying;if(!st||st.closing)return;st.closing=true;
+ st.el.querySelector('.pc-b').scrollTop=0;st.el.classList.remove('landed');st.v.classList.remove('on');
+ Object.assign(st.el.style,box(st.c.getBoundingClientRect()));
+ const now=box(target()),end=box(st.c.getBoundingClientRect()),o={duration:still?1:700,easing:'cubic-bezier(.4,.1,.2,1)',fill:'both'};
+ st.a.cancel();st.r.cancel();
+ st.el.firstChild.animate([{transform:'rotateY(180deg)'},{transform:'rotateY(0deg)'}],o);
+ st.el.animate([now,end],o).onfinish=()=>{st.el.remove();st.v.remove();st.others.forEach(n=>n.inert=false);document.body.style.overflow='';st.c.style.visibility='';flying=null;
+  st.c.querySelector('.pc-f').focus({preventScroll:true});if(typeof then==='function')then()};
+}
+$$('.pc').forEach(c=>{const f=c.querySelector('.pc-f');
+ f.onclick=()=>openCard(c);f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCard(c)}}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard()});
 
-// Reserva → WhatsApp
+// Pré-orçamento e reserva → WhatsApp
 const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
 const br=s=>s.split('-').reverse().join('/');
+const R=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const td=new Date(),tm=new Date(td);tm.setDate(td.getDate()+1);
 $('#ci').min=iso(td);$('#ci').value=iso(td);$('#co').min=iso(tm);$('#co').value=iso(tm);
-$('#ci').onchange=()=>{const d=new Date($('#ci').value+'T12:00:00');d.setDate(d.getDate()+1);$('#co').min=iso(d);if($('#co').value<iso(d))$('#co').value=iso(d)};
-$('#send').onclick=()=>{const ci=$('#ci').value,co=$('#co').value;
- if(!ci||!co||co<=ci){$('#err').style.display='block';return}$('#err').style.display='none';
- const m=`Olá! Gostaria de consultar disponibilidade na Estação Rural:\n• Acomodação: ${$('#kd').value}\n• Check-in: ${br(ci)}\n• Check-out: ${br(co)}\n• Hóspedes: ${$('#gu').value}\n\nPode me passar valores e condições?`;
+function quote(){
+ const k=$('#kd').value,day=k==='Day use',suite=k==='Suíte',ad=+$('#ad').value,ch=+$('#ch').value,g=ad+ch,ci=$('#ci').value,co=$('#co').value,pg=$('#pg').value;
+ $('#coF').style.display=day?'none':'';$('#cfF').style.display=suite?'none':'';$('#ciL').textContent=day?'Data':'Check-in';
+ if(!ci||(!day&&(!co||co<=ci)))return null;
+ const n=day?0:Math.round((Date.parse(co)-Date.parse(ci))/864e5),lines=[];let total=null;
+ if(!day)lines.push(['Diárias',String(n)]);
+ lines.push(['Hóspedes',g+' ('+ad+' adulto'+(ad>1?'s':'')+(ch?' + '+ch+' criança'+(ch>1?'s':''):'')+')']);
+ if(suite){
+  if(g<=4){const sub=(200*ad+100*ch)*n,pix=(pg==='Pix'||pg==='Dinheiro')?20*n:0,pct=n>=5?7:n>=3?5:0,perm=sub*pct/100;
+   lines.push(['Adultos ('+ad+' × '+R(200)+' por diária)',R(200*ad*n)]);if(ch)lines.push(['Crianças — meia ('+ch+' × '+R(100)+' por diária)',R(100*ch*n)]);
+   if(pix)lines.push(['Desconto '+pg+' (R$ 20 × '+n+' diária'+(n>1?'s':'')+')','- '+R(pix)]);
+   if(perm)lines.push(['Desconto de permanência ('+pct+'%)','- '+R(perm)]);
+   total=sub-pix-perm;
+  }else lines.push(['Valor para '+g+' pessoas','sob consulta']);
+ }else{
+  lines.push([k,'sob consulta']);
+  if($('#cf').checked){let sum=0;
+   for(let i=day?0:1;i<=n;i++){const w=new Date(ci+'T12:00:00');w.setDate(w.getDate()+i);const d=w.getDay();sum+=(d===0||d===6?40:30)*g}
+   lines.push(['Café avulso ('+g+' pessoa'+(g>1?'s':'')+')',R(sum)]);total=sum;}
+ }
+ return{k,day,ad,ch,g,ci,co,n,pg,lines,total,label:suite?'Total estimado':'Subtotal só do café'};
+}
+function paint(){const q=quote(),el=$('#quote');if(!q){el.innerHTML='Informe datas válidas para ver o valor.';return}
+ el.innerHTML=q.lines.map(l=>'<div><span>'+l[0]+'</span><b>'+l[1]+'</b></div>').join('')+'<div class="tot"><span>'+(q.total===null?'Valor':q.label)+'</span><span>'+(q.total===null?'Sob consulta':R(q.total))+'</span></div>'}
+$('#ci').onchange=()=>{if($('#ci').value){const d=new Date($('#ci').value+'T12:00:00');d.setDate(d.getDate()+1);$('#co').min=iso(d);if($('#co').value<iso(d))$('#co').value=iso(d)}paint()};
+['co','ad','ch','kd','pg','cf'].forEach(i=>$('#'+i).addEventListener('change',paint));
+paint();
+$('#send').onclick=()=>{const q=quote();
+ if(!q){$('#err').textContent='Confira as datas: o check-out precisa ser depois do check-in.';$('#err').style.display='block';return}$('#err').style.display='none';
+ const m=['Olá! Gostaria de fazer uma pré-reserva na Estação Rural:',($('#nm').value.trim()?'• Nome: '+$('#nm').value.trim():false),'• Modalidade: '+q.k,q.day?'• Data: '+br(q.ci):'• Check-in: '+br(q.ci),!q.day&&'• Check-out: '+br(q.co),'• Adultos: '+q.ad,q.ch>0&&'• Crianças (até 10 anos, meia): '+q.ch,'• Pagamento: '+q.pg,...q.lines.filter(l=>l[0]!=='Hóspedes').map(l=>'• '+l[0]+': '+l[1]),'• '+(q.total===null?'Valor: sob consulta':q.label+': '+R(q.total)),'','Pode confirmar disponibilidade e condições?'].filter(x=>x!==false).join('\n');
  window.open(wa(m),'_blank','noopener')};
 
 // Carrossel de sessões
@@ -204,7 +336,7 @@ figs.forEach((f,i)=>{f.tabIndex=0;f.setAttribute('role','button');const g=()=>{s
 lb.querySelector('.c').onclick=()=>close(lb);lb.querySelector('.p').onclick=()=>show(gi-1);lb.querySelector('.n').onclick=()=>show(gi+1);
 lb.addEventListener('touchstart',e=>{gx=e.changedTouches[0].clientX},{passive:true});
 lb.addEventListener('touchend',e=>{if(gx===null)return;const dx=e.changedTouches[0].clientX-gx;gx=null;if(Math.abs(dx)>45)show(gi+(dx<0?1:-1))},{passive:true});
-document.addEventListener('keydown',e=>{if(lb.classList.contains('open')){if(e.key==='Escape')close(lb);if(e.key==='ArrowRight')show(gi+1);if(e.key==='ArrowLeft')show(gi-1)}else if(e.key==='Escape')close(ov)});
+document.addEventListener('keydown',e=>{if(lb.classList.contains('open')){if(e.key==='Escape')close(lb);if(e.key==='ArrowRight')show(gi+1);if(e.key==='ArrowLeft')show(gi-1)}else if(e.key==='Escape'){[ov,tv,hr,hs].forEach(x=>x.classList.contains('open')&&close(x))}});
 })();
 </script>
 </body>
