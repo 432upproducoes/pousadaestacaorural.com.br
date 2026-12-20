@@ -110,10 +110,12 @@
 .faq details[open] summary:after{content:"\2212"}
 .faq summary:focus-visible{outline:2px solid #2f7a50;outline-offset:2px}
 .faq details>div{padding:0 18px 16px}.faq details p{margin:0;font-size:14px;line-height:1.8;color:var(--muted)}.faq details a{color:#1f8a52;font-weight:600;text-decoration:underline}
-@media(max-width:1000px) and (min-width:761px){.nav{gap:11px;font-size:11px}.nav .navcta{padding:10px 11px}.brand small{display:none}.header{padding:0 3%}}
+@media(max-width:1180px) and (min-width:761px){.nav{gap:12px;font-size:10.5px}.nav a{white-space:nowrap}.nav .navcta{padding:10px 10px}.brand small{display:none}.brand b{white-space:nowrap;font-size:11px;letter-spacing:.1em}.brand img{width:32px;height:42px}.header{padding:0 2.5%;gap:10px}}
 @media(max-width:900px){.loc-grid{grid-template-columns:1fr}.map-wrap{min-height:340px}.atr-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.atr-grid{grid-template-columns:1fr}.map-wrap{min-height:300px}.wx-days{grid-template-columns:1fr 1fr}.loc-info{padding:18px}.faq summary{font-size:17px}}
 
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}@media(max-width:900px){.btn-row{justify-content:flex-start}}
+.dlg.tv.wide{width:min(980px,100%)}.dlg.tv.wide .atr-grid{grid-template-columns:1fr 1fr}.dlg.tv .atr{background:var(--paper)}.dlg.tv .sub-p{margin-top:0}@media(max-width:600px){.dlg.tv.wide .atr-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -201,34 +203,20 @@
 <p>Entre as possibilidades estão luau, música ao vivo, intervenções artísticas durante o jantar e apresentações de dança clássica integradas à gastronomia.</p>
 <a class="btn gold" id="musicWa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar programação musical</a></div><img src="assets/exterior-piscina-crepusculo.jpg" alt="Crepúsculo na Estação Rural, cenário para música ao vivo" loading="lazy"></section>
 
-<section class="section alt" id="localizacao"><div class="head"><div><h2 class="title">Perto da cidade,<br><em>no ritmo do campo.</em></h2></div><p>A cerca de 2 km do centro de Bragança Paulista.</p></div>
+<section class="section alt" id="localizacao"><div class="head"><div><h2 class="title">Perto da cidade,<br><em>no ritmo do campo.</em></h2></div><div class="head-r"><div class="btn-row"><button type="button" class="btn ghost sm" id="trBtn">Turismo em Bragança</button><button type="button" class="btn ghost sm" id="svBtn">Serviços próximos</button></div><p>A cerca de 2 km do centro de Bragança Paulista.</p></div></div>
 <div class="cards"><div class="card"><h3>Acesso fácil</h3><p>Chegue sem complicação e tenha a cidade por perto durante a estadia.</p></div><div class="card"><h3>Paisagem rural</h3><p>Natureza, tranquilidade e um horizonte de morros, com vista para a região da Pedra Grande de Atibaia.</p></div><div class="card"><h3>Estacionamento</h3><p>Estacionamento rotativo em área interna da propriedade, no pátio da pousada, iluminado e monitorado.</p></div></div>
 <div class="loc-grid" id="mapa">
-<div class="map-wrap"><iframe title="Mapa com a localização exata da Estação Rural" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Esta%C3%A7%C3%A3o%20Rural%2C%20Av.%20S%C3%A3o%20Francisco%20de%20Assis%2C%204001%20-%20Santa%20Helena%2C%20Bragan%C3%A7a%20Paulista%20-%20SP%2C%2012916-350&amp;output=embed"></iframe></div>
+<div class="map-wrap"><iframe title="Mapa com a localização exata da Estação Rural" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=-22.9959946,-46.5286419&amp;z=16&amp;output=embed"></iframe></div>
 <div class="loc-info"><h3>Como chegar</h3>
 <address>Av. São Francisco de Assis, 4001<br>Santa Helena · Bragança Paulista/SP<br>CEP 12916-350</address>
 <div class="loc-btns">
-<a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Esta%C3%A7%C3%A3o%20Rural%2C%20Av.%20S%C3%A3o%20Francisco%20de%20Assis%2C%204001%20-%20Santa%20Helena%2C%20Bragan%C3%A7a%20Paulista%20-%20SP" target="_blank" rel="noopener">Abrir no Google Maps</a>
-<a class="btn primary" href="https://waze.com/ul?q=Av.%20S%C3%A3o%20Francisco%20de%20Assis%2C%204001%20-%20Santa%20Helena%2C%20Bragan%C3%A7a%20Paulista%20-%20SP&amp;navigate=yes" target="_blank" rel="noopener">Abrir no Waze</a>
-<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20S%C3%A3o%20Francisco%20de%20Assis%2C%204001%20-%20Santa%20Helena%2C%20Bragan%C3%A7a%20Paulista%20-%20SP&amp;travelmode=driving" target="_blank" rel="noopener">Rota a partir da minha localização</a>
+<a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=-22.9959946,-46.5286419" target="_blank" rel="noopener">Abrir no Google Maps</a>
+<a class="btn primary" href="https://waze.com/ul?ll=-22.9959946%2C-46.5286419&amp;navigate=yes" target="_blank" rel="noopener">Abrir no Waze</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.9959946,-46.5286419&amp;travelmode=driving" target="_blank" rel="noopener">Rota a partir da minha localização</a>
 </div>
 <div class="wx" id="wx" aria-live="polite"><p class="note">Carregando a previsão do tempo…</p></div>
 </div></div>
 
-<div class="sub" id="turismo"><h3 class="sub-h">Turismo em Bragança Paulista</h3>
-<p class="sub-p">Principais atrações da região, com distância e tempo aproximados de carro a partir da pousada. Toque em “Ver rota” para o trajeto exato em tempo real.</p>
-<div class="atr-grid" id="atr"></div>
-<p class="note">Distâncias e tempos são aproximados e variam com o trânsito. Confira dias e horários de funcionamento antes de ir.</p></div>
-
-<div class="sub" id="servicos"><h3 class="sub-h">Serviços próximos</h3>
-<p class="sub-p">Tudo o que você pode precisar durante a estadia, a poucos minutos de carro. Os botões abrem o Google Maps com as opções mais próximas da pousada.</p>
-<div class="atr-grid">
-<div class="atr"><h4>Restaurantes</h4><p>Nosso restaurante recebe também quem não está hospedado. Na região central há outras opções, com destaque para a linguiça bragantina.</p><a class="btn ghost sm svc" data-q="restaurantes" target="_blank" rel="noopener">Ver restaurantes</a></div>
-<div class="atr"><h4>Supermercados</h4><p>Para abastecer a cozinha compartilhada do camping e do motorhome ou garantir o básico da viagem.</p><a class="btn ghost sm svc" data-q="supermercados" target="_blank" rel="noopener">Ver supermercados</a></div>
-<div class="atr"><h4>Farmácias</h4><p>Farmácias na cidade, incluindo opções com funcionamento estendido.</p><a class="btn ghost sm svc" data-q="farmácias" target="_blank" rel="noopener">Ver farmácias</a></div>
-<div class="atr"><h4>Hospitais e pronto atendimento</h4><p>Na cidade: Santa Casa de Misericórdia de Bragança Paulista, Hospital Universitário São Francisco e pronto atendimento 24 horas da Unimed. Em emergência, ligue 192 (SAMU).</p><a class="btn ghost sm svc" data-q="hospital pronto atendimento" target="_blank" rel="noopener">Ver hospitais</a></div>
-<div class="atr"><h4>Postos de combustível</h4><p>Postos na cidade e nos principais acessos, úteis para abastecer antes da chegada ou da volta.</p><a class="btn ghost sm svc" data-q="posto de combustível" target="_blank" rel="noopener">Ver postos</a></div>
-</div></div>
 </section>
 
 <section class="section" id="guia"><div class="head"><div><p class="eyebrow">ANTES DE VIAJAR</p><h2 class="title">Guia do hóspede<br><em>e perguntas frequentes.</em></h2></div><p>O que levar para aproveitar melhor a estadia e as respostas para as dúvidas mais comuns.</p></div>
@@ -239,7 +227,7 @@
 </div>
 <div class="sub" id="faq"><h3 class="sub-h">Perguntas frequentes</h3>
 <div class="faq">
-<details><summary>Crianças pagam?</summary><div><p>No camping, no motorhome e no Day Use, crianças até 6 anos não pagam; acima de 6 anos, vale o valor integral. Nas suítes, crianças de até 10 anos pagam meia (50% do valor por pessoa).</p></div></details>
+<details><summary>Crianças pagam?</summary><div><p>Camping, motorhome e Day Use custam R$ 50 por pessoa (por diária). No camping e no motorhome, crianças até 6 anos não pagam; acima de 6 anos, vale o valor integral. No Day Use, crianças a partir de 6 anos pagam integral. Nas suítes, crianças de até 10 anos pagam meia (50% do valor por pessoa).</p></div></details>
 <details><summary>Posso levar meu pet?</summary><div><p>A política para animais de estimação depende da modalidade e da data. Pergunte pelo <a class="faq-wa" href="#" target="_blank" rel="noopener">WhatsApp</a> antes de reservar.</p></div></details>
 <details><summary>Como funciona o estacionamento?</summary><div><p>O estacionamento é rotativo, em área interna da propriedade, no pátio da pousada, iluminado e monitorado.</p></div></details>
 <details><summary>Quais refeições estão incluídas?</summary><div><p>As diárias das suítes incluem café da manhã para a ocupação contratada. No camping, no motorhome e no Day Use o café não está incluído e pode ser comprado avulso: R$ 35 durante a semana e R$ 40 no fim de semana, por pessoa. O restaurante também recebe visitantes que não estão hospedados; veja os horários em “Horário de funcionamento”, na seção Gastronomia.</p></div></details>
@@ -258,10 +246,21 @@
 <div class="ov" id="tv" aria-hidden="true"><div class="dlg tv" role="dialog" aria-modal="true" aria-labelledby="tvT"><button class="x" aria-label="Fechar">×</button><div><h2 id="tvT">Valores e condições</h2>
 <div class="tables"><table class="tbl"><tr><th>Suíte, por diária</th><th>Valor</th></tr><tr><td>1 pessoa</td><td>R$ 200</td></tr><tr><td>2 pessoas (casal)</td><td>R$ 400</td></tr><tr><td>3 pessoas</td><td>R$ 600</td></tr><tr><td>4 pessoas</td><td>R$ 800</td></tr><tr><td>5 pessoas (cama adicional)</td><td>Consulte</td></tr></table>
 <table class="tbl"><tr><th>Condição</th><th>Benefício</th></tr><tr><td>Pix ou dinheiro</td><td>R$ 20 de desconto na diária</td></tr><tr><td>Crédito ou débito</td><td>Preço integral</td></tr><tr><td>3 diárias</td><td>5% de desconto</td></tr><tr><td>5 diárias ou mais</td><td>7% de desconto</td></tr><tr><td>Mensalistas</td><td>Consultar tabela específica</td></tr></table></div>
-<p class="note">Diárias das suítes incluem café da manhã para a ocupação contratada. Crianças de até 10 anos pagam meia (50% do valor por pessoa). Os descontos de pagamento (Pix ou dinheiro) e de permanência são somados. Os valores podem variar conforme dia da semana, procura, clima, períodos especiais e negociação; fins de semana de maior procura podem chegar a R$ 450 para casal.</p><p class="note"><b>Camping, motorhome e Day Use:</b> crianças até 6 anos não pagam; acima de 6 anos, valor integral. Café da manhã avulso: R$ 35 durante a semana e R$ 40 no fim de semana, por pessoa.</p></div></div></div>
+<p class="note">Diárias das suítes incluem café da manhã para a ocupação contratada. Crianças de até 10 anos pagam meia (50% do valor por pessoa). Os descontos de pagamento (Pix ou dinheiro) e de permanência são somados. Os valores podem variar conforme dia da semana, procura, clima, períodos especiais e negociação; fins de semana de maior procura podem chegar a R$ 450 para casal.</p><p class="note"><b>Camping, motorhome e Day Use:</b> R$ 50 por pessoa (por diária, no camping e no motorhome). No camping e no motorhome, crianças até 6 anos não pagam e, acima de 6 anos, pagam integral. No Day Use, crianças a partir de 6 anos pagam integral. Café da manhã avulso: R$ 35 durante a semana e R$ 40 no fim de semana, por pessoa.</p></div></div></div>
 
 <div class="ov" id="hr" aria-hidden="true"><div class="dlg tv" role="dialog" aria-modal="true" aria-labelledby="hrT"><button class="x" aria-label="Fechar">×</button><div><h2 id="hrT">Horário de funcionamento</h2><table class="tbl"><tr><th>Dia</th><th>Restaurante</th></tr><tr><td>Segunda a quarta</td><td>Café da manhã</td></tr><tr><td>Quinta-feira</td><td>Café da manhã e espetinhos a partir das 18h</td></tr><tr><td>Sexta-feira</td><td>Café da manhã e espetinhos a partir das 18h</td></tr><tr><td>Sábado</td><td>Café da manhã, almoço e jantar</td></tr><tr><td>Domingo</td><td>Café da manhã e espetinhos até 15h</td></tr></table><p class="note">O restaurante também recebe visitantes que não estão hospedados.</p></div></div></div>
 <div class="ov" id="hs" aria-hidden="true"><div class="dlg tv" role="dialog" aria-modal="true" aria-labelledby="hsT"><button class="x" aria-label="Fechar">×</button><div><h2 id="hsT">Uma história construída entre viagens, natureza e hospitalidade.</h2><p class="hp">A Pousada Estação Rural nasce de uma trajetória de descobertas, experiências e paixão por receber. Inspirada pelas vivências e viagens de seus atuais responsáveis, a propriedade ganha uma nova identidade, preservando suas raízes e valorizando o que o campo tem de mais especial: tranquilidade, natureza e momentos de convivência.</p><p class="hp">O espaço também guarda curiosidades de sua história. Há mais de duas décadas, a propriedade abrigava uma estrutura de equoterapia, e antigas baias de cavalos foram posteriormente adaptadas e transformadas em suítes.</p><p class="hp">Hoje, essa história se mistura a uma nova fase: um lugar para desacelerar, compartilhar experiências e descobrir os pequenos prazeres da vida no campo.</p></div></div></div>
+<div class="ov" id="tr" aria-hidden="true"><div class="dlg tv wide" role="dialog" aria-modal="true" aria-labelledby="trT"><button class="x" aria-label="Fechar">×</button><div><h2 id="trT">Turismo em Bragança Paulista</h2><p class="sub-p">Principais atrações da região, com distância e tempo aproximados de carro a partir da pousada. Toque em “Ver rota” para o trajeto exato em tempo real.</p>
+<div class="atr-grid" id="atr"></div>
+<p class="note">Distâncias e tempos são aproximados e variam com o trânsito. Confira dias e horários de funcionamento antes de ir.</p></div></div></div>
+<div class="ov" id="sv" aria-hidden="true"><div class="dlg tv wide" role="dialog" aria-modal="true" aria-labelledby="svT"><button class="x" aria-label="Fechar">×</button><div><h2 id="svT">Serviços próximos</h2><p class="sub-p">Tudo o que você pode precisar durante a estadia, a poucos minutos de carro. Os botões abrem o Google Maps com as opções mais próximas da pousada.</p>
+<div class="atr-grid">
+<div class="atr"><h4>Restaurantes</h4><p>Nosso restaurante recebe também quem não está hospedado. Na região central há outras opções, com destaque para a linguiça bragantina.</p><a class="btn ghost sm svc" data-q="restaurantes" target="_blank" rel="noopener">Ver restaurantes</a></div>
+<div class="atr"><h4>Supermercados</h4><p>Para abastecer a cozinha compartilhada do camping e do motorhome ou garantir o básico da viagem.</p><a class="btn ghost sm svc" data-q="supermercados" target="_blank" rel="noopener">Ver supermercados</a></div>
+<div class="atr"><h4>Farmácias</h4><p>Farmácias na cidade, incluindo opções com funcionamento estendido.</p><a class="btn ghost sm svc" data-q="farmácias" target="_blank" rel="noopener">Ver farmácias</a></div>
+<div class="atr"><h4>Hospitais e pronto atendimento</h4><p>Na cidade: Santa Casa de Misericórdia de Bragança Paulista, Hospital Universitário São Francisco e pronto atendimento 24 horas da Unimed. Em emergência, ligue 192 (SAMU).</p><a class="btn ghost sm svc" data-q="hospital pronto atendimento" target="_blank" rel="noopener">Ver hospitais</a></div>
+<div class="atr"><h4>Postos de combustível</h4><p>Postos na cidade e nos principais acessos, úteis para abastecer antes da chegada ou da volta.</p><a class="btn ghost sm svc" data-q="posto de combustível" target="_blank" rel="noopener">Ver postos</a></div>
+</div></div></div></div>
 <div class="ov" id="ov" aria-hidden="true"><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dT"><button class="x" aria-label="Fechar">×</button><img id="dI" src="" alt=""><div class="dlg-copy"><p class="eyebrow" id="dK"></p><h2 id="dT"></h2><div id="dX"></div><div class="mini" id="dM"></div><div id="dC"></div></div></div></div>
 <div class="lb" id="lb" aria-hidden="true"><button class="c" aria-label="Fechar">×</button><button class="p" aria-label="Anterior">‹</button><img id="lI" src="" alt=""><button class="n" aria-label="Próxima">›</button><p id="lP"></p></div>
 
@@ -274,10 +273,11 @@ const A='assets/';
 // ===== Configuração central: ajuste preços e regras aqui =====
 const CFG={
  cafe:{semana:35,fimDeSemana:40},          // café da manhã avulso, por pessoa (R$)
- criancaGratisAte:6,                        // camping, motorhome e day use: até esta idade não paga
- precos:{Camping:null,Motorhome:null,'Day use':null}, // por pessoa; null = "sob consulta"
+ gratisAte:{Camping:6,Motorhome:6,'Day use':5}, // idade máxima que não paga (Day use: paga a partir de 6 anos)
+ precos:{Camping:50,Motorhome:50,'Day use':50}, // por pessoa, por diária; null = "sob consulta"
+ coord:'-22.9959946,-46.5286419',
  endereco:'Estação Rural, Av. São Francisco de Assis, 4001 - Santa Helena, Bragança Paulista - SP, 12916-350',
- clima:{lat:-22.9527,lon:-46.5419,nome:'Bragança Paulista'}
+ clima:{lat:-22.9959946,lon:-46.5286419,nome:'Estação Rural, Bragança Paulista'}
 };
 $('#floatWa').href=wa('Olá! Gostaria de informações sobre a Estação Rural.');
 $('#footWa').href=wa('Olá! Gostaria de informações sobre a Estação Rural.');
@@ -292,9 +292,9 @@ $$('#nav a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');mb.setAttrib
 // Dados
 const stays={
 suites:{t:'Suítes',k:'POUSADA',kind:'Suíte',img:A+'quarto-casal-preparado.jpg',alt:'Suíte de casal preparada',d:'6 duplas, 2 triplas e 1 quádrupla. Café da manhã incluído.',ph:['quarto-casal-preparado','quarto-detalhe-preparado','banheiro-preparado'],x:'<p>Conforto, privacidade e tranquilidade depois de um dia ao ar livre.</p><p>6 suítes duplas, 2 triplas e 1 quádrupla, adaptável para cinco com cama adicional. Café da manhã incluído na diária.</p><p>Frigobar, ventilador, Smart TV (streaming, sem canais abertos), banheiro privativo e Wi-Fi. Bebidas do frigobar são cobradas separadamente.</p>'},
-camping:{t:'Camping',k:'NATUREZA',kind:'Camping',img:A+'exterior-varanda-dia.jpg',alt:'Área verde da propriedade',d:'Monte sua barraca e viva perto da natureza.',ph:['exterior-varanda-dia','exterior-piscina-dia','interior-patio-dia'],x:'<p>Banheiro com chuveiro quente, Wi-Fi, cozinha compartilhada, áreas externas da propriedade e contato com a natureza.</p><p>Café da manhã não incluído, disponível para compra à parte.</p><p><strong>Crianças até 6 anos não pagam;</strong> acima de 6 anos, valor integral.</p>'},
-motorhome:{t:'Motorhome',k:'ESTRADA & LIBERDADE',kind:'Motorhome',img:A+'exterior-sede-crepusculo.jpg',alt:'Área externa ao entardecer',d:'Espaço compartilhado com o camping.',ph:['exterior-sede-crepusculo','exterior-varanda-dia','exterior-piscina-dia'],x:'<p>Espaço para motorhome com banheiro com chuveiro quente, Wi-Fi e acesso às áreas externas, em estrutura compartilhada com o camping.</p><p><strong>Crianças até 6 anos não pagam;</strong> acima de 6 anos, valor integral.</p>'},
-dayuse:{t:'Day use',k:'UM DIA NA ESTAÇÃO',kind:'Day use',img:A+'exterior-piscina-dia.jpg',alt:'Piscina e área externa',d:'Passe o dia. Café da manhã não incluído.',ph:['exterior-piscina-dia','interior-patio-dia','restaurante-dia'],x:'<p>O day use não inclui café da manhã; a alimentação pode ser adquirida separadamente.</p><p>Atividades e espaços dependem das condições e disponibilidades da pousada.</p><p><strong>Crianças até 6 anos não pagam;</strong> acima de 6 anos, valor integral.</p>'}};
+camping:{t:'Camping',k:'NATUREZA',kind:'Camping',img:A+'exterior-varanda-dia.jpg',alt:'Área verde da propriedade',d:'Monte sua barraca e viva perto da natureza.',ph:['exterior-varanda-dia','exterior-piscina-dia','interior-patio-dia'],x:'<p>Banheiro com chuveiro quente, Wi-Fi, cozinha compartilhada, áreas externas da propriedade e contato com a natureza.</p><p>Café da manhã não incluído, disponível para compra à parte.</p><p>R$ 50 por pessoa, por diária. <strong>Crianças até 6 anos não pagam;</strong> acima de 6 anos, valor integral.</p>'},
+motorhome:{t:'Motorhome',k:'ESTRADA & LIBERDADE',kind:'Motorhome',img:A+'exterior-sede-crepusculo.jpg',alt:'Área externa ao entardecer',d:'Espaço compartilhado com o camping.',ph:['exterior-sede-crepusculo','exterior-varanda-dia','exterior-piscina-dia'],x:'<p>Espaço para motorhome com banheiro com chuveiro quente, Wi-Fi e acesso às áreas externas, em estrutura compartilhada com o camping.</p><p>R$ 50 por pessoa, por diária. <strong>Crianças até 6 anos não pagam;</strong> acima de 6 anos, valor integral.</p>'},
+dayuse:{t:'Day use',k:'UM DIA NA ESTAÇÃO',kind:'Day use',img:A+'exterior-piscina-dia.jpg',alt:'Piscina e área externa',d:'Passe o dia. Café da manhã não incluído.',ph:['exterior-piscina-dia','interior-patio-dia','restaurante-dia'],x:'<p>O day use não inclui café da manhã; a alimentação pode ser adquirida separadamente.</p><p>Atividades e espaços dependem das condições e disponibilidades da pousada.</p><p>R$ 50 por pessoa. <strong>Crianças menores de 6 anos não pagam;</strong> a partir de 6 anos, valor integral.</p>'}};
 const exps=[
 {id:'piscina',t:'Piscina & descanso',s:'Piscinas adulta e infantil com vista do alto do vale.',i:'☼',img:'exterior-piscina-dia',x:'<p>Relaxe em nossas piscinas adulta e infantil, em um cenário privilegiado no alto do vale, com uma vista encantadora para o horizonte de morros e a região da Pedra Grande de Atibaia. Um convite para desacelerar, contemplar a natureza e aproveitar cada momento.</p>'},
 {id:'cavalo',c:1,t:'Passeios a cavalo',s:'Explore a paisagem rural em uma experiência para apreciar o caminho.',i:'♘',img:'exterior-varanda-dia',x:'<p>O passeio a cavalo aproxima você da paisagem rural e cria uma conexão especial com o animal. Um convite para observar o caminho, sentir o ritmo da natureza e viver o campo de outro jeito.</p>'},
@@ -366,7 +366,7 @@ $('#ci').min=iso(td);$('#ci').value=iso(td);$('#co').min=iso(tm);$('#co').value=
 function quote(){
  const k=$('#kd').value,day=k==='Day use',suite=k==='Suíte',ad=+$('#ad').value,ch=+$('#ch').value,g=ad+ch,ci=$('#ci').value,co=$('#co').value,pg=$('#pg').value;
  $('#coF').style.display=day?'none':'';$('#cfF').style.display=suite?'none':'';$('#ciL').textContent=day?'Data':'Check-in';
- $('#adL').textContent=suite?'Adultos':'Adultos e maiores de '+CFG.criancaGratisAte+' anos';$('#chL').textContent=suite?'Crianças (até 10 anos)':'Crianças até '+CFG.criancaGratisAte+' anos (grátis)';
+ $('#adL').textContent=suite?'Adultos':(k==='Day use'?'Adultos e crianças a partir de 6 anos':'Adultos e maiores de 6 anos');$('#chL').textContent=suite?'Crianças (até 10 anos)':'Crianças '+gtxt(k)+' (grátis)';
  if(!ci||(!day&&(!co||co<=ci)))return null;
  const n=day?0:Math.round((Date.parse(co)-Date.parse(ci))/864e5),lines=[];let total=null;
  if(!day)lines.push(['Diárias',String(n)]);
@@ -380,7 +380,7 @@ function quote(){
   }else lines.push(['Valor para '+g+' pessoas','sob consulta']);
  }else{
   const pu=CFG.precos[k],nn=day?1:n;
-  if(ch)lines.push(['Crianças até '+CFG.criancaGratisAte+' anos ('+ch+')','Grátis']);
+  if(ch)lines.push(['Crianças '+gtxt(k)+' ('+ch+')','Grátis']);
   if(typeof pu==='number'){lines.push([k+' ('+ad+' × '+R(pu)+(day?'':' por diária')+')',R(pu*ad*nn)]);total=pu*ad*nn}
   else lines.push([k,'sob consulta']);
   if($('#cf').checked){let sum=0;
@@ -396,7 +396,7 @@ $('#ci').onchange=()=>{if($('#ci').value){const d=new Date($('#ci').value+'T12:0
 paint();
 $('#send').onclick=()=>{const q=quote();
  if(!q){$('#err').textContent='Confira as datas: o check-out precisa ser depois do check-in.';$('#err').style.display='block';return}$('#err').style.display='none';
- const m=['Olá! Gostaria de fazer uma pré-reserva na Estação Rural:',($('#nm').value.trim()?'• Nome: '+$('#nm').value.trim():false),'• Modalidade: '+q.k,q.day?'• Data: '+br(q.ci):'• Check-in: '+br(q.ci),!q.day&&'• Check-out: '+br(q.co),'• '+(q.suite?'Adultos':'Adultos e maiores de '+CFG.criancaGratisAte+' anos')+': '+q.ad,q.ch>0&&(q.suite?'• Crianças (até 10 anos, meia): '+q.ch:'• Crianças (até '+CFG.criancaGratisAte+' anos, grátis): '+q.ch),'• Pagamento: '+q.pg,...q.lines.filter(l=>l[0]!=='Hóspedes').map(l=>'• '+l[0]+': '+l[1]),'• '+(q.total===null?'Valor: sob consulta':q.label+': '+R(q.total)),'','Pode confirmar disponibilidade e condições?'].filter(x=>x!==false).join('\n');
+ const m=['Olá! Gostaria de fazer uma pré-reserva na Estação Rural:',($('#nm').value.trim()?'• Nome: '+$('#nm').value.trim():false),'• Modalidade: '+q.k,q.day?'• Data: '+br(q.ci):'• Check-in: '+br(q.ci),!q.day&&'• Check-out: '+br(q.co),'• '+(q.suite?'Adultos':(q.k==='Day use'?'Adultos e crianças a partir de 6 anos':'Adultos e maiores de 6 anos'))+': '+q.ad,q.ch>0&&(q.suite?'• Crianças (até 10 anos, meia): '+q.ch:'• Crianças ('+gtxt(q.k)+', grátis): '+q.ch),'• Pagamento: '+q.pg,...q.lines.filter(l=>l[0]!=='Hóspedes').map(l=>'• '+l[0]+': '+l[1]),'• '+(q.total===null?'Valor: sob consulta':q.label+': '+R(q.total)),'','Pode confirmar disponibilidade e condições?'].filter(x=>x!==false).join('\n');
  window.open(wa(m),'_blank','noopener')};
 
 // Carrossel de sessões
@@ -421,10 +421,11 @@ figs.forEach((f,i)=>{f.tabIndex=0;f.setAttribute('role','button');const g=()=>{s
 lb.querySelector('.c').onclick=()=>close(lb);lb.querySelector('.p').onclick=()=>show(gi-1);lb.querySelector('.n').onclick=()=>show(gi+1);
 lb.addEventListener('touchstart',e=>{gx=e.changedTouches[0].clientX},{passive:true});
 lb.addEventListener('touchend',e=>{if(gx===null)return;const dx=e.changedTouches[0].clientX-gx;gx=null;if(Math.abs(dx)>45)show(gi+(dx<0?1:-1))},{passive:true});
-document.addEventListener('keydown',e=>{if(lb.classList.contains('open')){if(e.key==='Escape')close(lb);if(e.key==='ArrowRight')show(gi+1);if(e.key==='ArrowLeft')show(gi-1)}else if(e.key==='Escape'){[ov,tv,hr,hs].forEach(x=>x.classList.contains('open')&&close(x))}});
+document.addEventListener('keydown',e=>{if(lb.classList.contains('open')){if(e.key==='Escape')close(lb);if(e.key==='ArrowRight')show(gi+1);if(e.key==='ArrowLeft')show(gi-1)}else if(e.key==='Escape'){[ov,tv,hr,hs,tr,sv].forEach(x=>x.classList.contains('open')&&close(x))}});
 
 // ===== Turismo, serviços e clima =====
 const enc=encodeURIComponent;
+const gtxt=k=>k==='Day use'?'menores de 6 anos':'até 6 anos';
 const ATR=[
 {n:'Centro, Praça Raul Leme e Jardim Público',d:'O coração da cidade: áreas verdes para caminhar, descansar e conhecer o comércio local.',km:2,min:6,q:'Praça Raul Leme, Bragança Paulista - SP'},
 {n:'Museu Municipal Oswaldo Russomano',d:'Reúne a cultura e a história de Bragança Paulista.',km:2,min:6,q:'Museu Municipal Oswaldo Russomano, Bragança Paulista - SP'},
@@ -432,9 +433,9 @@ const ATR=[
 {n:'Lago do Taboão',d:'Cartão-postal da cidade, com passeios de pedalinho, caminhada, corrida e lazer ao ar livre.',km:4,min:10,q:'Lago do Taboão, Bragança Paulista - SP'},
 {n:'Linguiça bragantina',d:'Bragança é a Capital Nacional da Linguiça Artesanal: vale provar nos restaurantes e lojas da cidade.',km:2,min:6,q:'linguiça artesanal, Bragança Paulista - SP',busca:1},
 {n:'Pedra Grande, em Atibaia',d:'Parque com uma das vistas mais famosas da região, o mesmo horizonte que se avista da pousada.',km:30,min:45,q:'Parque Pedra Grande, Atibaia - SP'}];
-const rota=q=>'https://www.google.com/maps/dir/?api=1&origin='+enc(CFG.endereco)+'&destination='+enc(q)+'&travelmode=driving';
+const rota=q=>'https://www.google.com/maps/dir/?api=1&origin='+enc(CFG.coord)+'&destination='+enc(q)+'&travelmode=driving';
 $('#atr').innerHTML=ATR.map(a=>`<div class="atr"><span class="dist">≈ ${a.km} km · ${a.min} min de carro</span><h4>${a.n}</h4><p>${a.d}</p><a class="btn ghost sm" href="${a.busca?'https://www.google.com/maps/search/?api=1&query='+enc(a.q):rota(a.q)}" target="_blank" rel="noopener">${a.busca?'Ver no mapa':'Ver rota'}</a></div>`).join('');
-$$('.svc').forEach(a=>a.href='https://www.google.com/maps/search/?api=1&query='+enc(a.dataset.q+' perto de Av. São Francisco de Assis, 4001, Bragança Paulista - SP'));
+$$('.svc').forEach(a=>a.href='https://www.google.com/maps/search/'+enc(a.dataset.q)+'/@'+CFG.coord+',14z');
 $$('.faq-wa').forEach(a=>a.href=wa('Olá! Tenho uma dúvida sobre a Estação Rural.'));
 
 const WXN={0:'Céu limpo',1:'Predomínio de sol',2:'Parcialmente nublado',3:'Nublado',45:'Neblina',48:'Neblina',51:'Garoa leve',53:'Garoa',55:'Garoa forte',56:'Garoa gelada',57:'Garoa gelada',61:'Chuva fraca',63:'Chuva',65:'Chuva forte',66:'Chuva gelada',67:'Chuva gelada',80:'Pancadas fracas',81:'Pancadas de chuva',82:'Pancadas fortes',95:'Tempestade',96:'Tempestade com granizo',99:'Tempestade com granizo'};
@@ -452,6 +453,7 @@ async function loadWx(){
   el.innerHTML='<p class="note">Não foi possível carregar a previsão agora. <a href="https://www.google.com/search?q='+enc('previsão do tempo '+CFG.clima.nome)+'" target="_blank" rel="noopener" style="text-decoration:underline">Ver previsão no Google</a>.</p>';
  }
 }
+const tr=$('#tr'),sv=$('#sv');[[tr,'#trBtn'],[sv,'#svBtn']].forEach(([el,b])=>{el.querySelector('.x').onclick=()=>close(el);el.onclick=e=>{if(e.target===el)close(el)};$(b).onclick=()=>open(el)});
 loadWx();setInterval(loadWx,30*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadWx()});
 
